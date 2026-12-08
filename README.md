@@ -21,9 +21,9 @@ This repository contains exclusively public human single-cell lung atlas workflo
 
 ## Repository Contents
 
-- `benchmarks/`: Public benchmark JSONs (`adams_crossval.json`, `benchmarks_cellgemma.json`, `vllm_microbench_result.json`).
+- `benchmarks/`: Public benchmark JSONs (`adams_crossval.json`, `benchmarks_cellgemma.json`, `vllm_microbench_result.json`, `tanimoto_baseline_public.json` — LOO 2D ECFP4 Tanimoto baseline ROC-AUC `0.175–0.440` across clinical-control panels, confirming structural diversity `mean Tanimoto = 0.091`).
 - `figures/`: Publication-grade 300-DPI figures (`fig1_lineage_purification_adams`, `fig2_truncation_ablation_controls`, `fig3a_vllm_speedup_safe`, `fig4_itgb6_at2_safe` in `.png`, `.svg`, and `.pdf`) plus figure generation script (`make_figs_safe.py`).
-- `scripts/`: Layer-1 public pipeline scripts (`prep_cell_sentences.py`, `paso_1b_adams_y_ortogonal.py`, `analyze_truncation_ablation.py`).
+- `scripts/`: Layer-1 public pipeline scripts (`prep_cell_sentences.py`, `paso_1b_adams_y_ortogonal.py`, `analyze_truncation_ablation.py`, `audit_tanimoto_and_smiles_public.py`).
 
 ## Governance & Data Scope
 

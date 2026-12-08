@@ -1,0 +1,1078 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-08T13:23:45.507069+00:00",
+  "public_controls_only": true,
+  "fingerprint": "Morgan ECFP4 (radius=2, fpSize=2048) via rdFingerprintGenerator.GetMorganGenerator",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 42,
+  "smiles_canonicalization_audit": {
+    "n_total": 15,
+    "n_valid_rdkit": 15,
+    "n_exact_rdkit_canonical_isomeric": 8,
+    "n_desalted_single_parent": 15,
+    "non_canonical_drugs": [
+      "nintedanib",
+      "nerandomilast",
+      "treprostinil",
+      "rentosertib",
+      "caffeine",
+      "ibuprofen",
+      "warfarin"
+    ],
+    "per_compound": [
+      {
+        "name": "nintedanib",
+        "group": "clinical_4",
+        "in_paso_b_10": true,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": false,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "MQQVBJQDKJXJRB-KTMFPKCZSA-N",
+        "smiles_sent": "CCOC(=O)c1ccc2[nH]c(=O)/c(=C(\\Nc3ccc(N(C)C(=O)Cc4ccccc4)cc3)c3ccccc3)c2c1",
+        "rdkit_canonical_isomeric": "CCOC(=O)c1ccc2c(c1)/C(=C(/Nc1ccc(N(C)C(=O)Cc3ccccc3)cc1)c1ccccc1)C(=O)N2"
+      },
+      {
+        "name": "pirfenidone",
+        "group": "clinical_4",
+        "in_paso_b_10": true,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": true,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "ISWRGOKTTBVCFA-UHFFFAOYSA-N",
+        "smiles_sent": "Cc1ccc(=O)n(-c2ccccc2)c1",
+        "rdkit_canonical_isomeric": "Cc1ccc(=O)n(-c2ccccc2)c1"
+      },
+      {
+        "name": "nerandomilast",
+        "group": "clinical_4",
+        "in_paso_b_10": true,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": false,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "UHYCLWAANUGUMN-UHFFFAOYSA-N",
+        "smiles_sent": "C1CC(C1)(CO)NC2=NC(=NC3=C2S(=O)CC3)N4CCC(CC4)C5=NC=C(C=N5)Cl",
+        "rdkit_canonical_isomeric": "O=S1CCc2nc(N3CCC(c4ncc(Cl)cn4)CC3)nc(NC3(CO)CCC3)c21"
+      },
+      {
+        "name": "treprostinil",
+        "group": "clinical_4",
+        "in_paso_b_10": true,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": false,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "PAJMKGZZBBTTOY-UHFFFAOYSA-N",
+        "smiles_sent": "CCCCCC(CCC1C(CC2C1CC3=C(C2)C(=CC=C3)OCC(=O)O)O)O",
+        "rdkit_canonical_isomeric": "CCCCCC(O)CCC1C(O)CC2Cc3c(cccc3OCC(=O)O)CC21"
+      },
+      {
+        "name": "rentosertib",
+        "group": "ood_pos",
+        "in_paso_b_10": true,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": false,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "ZVDNXHUSIKGTSF-UHFFFAOYSA-N",
+        "smiles_sent": "CC(C)N1C=NC(=C1C2=NC=C(N2)C(=O)NC3=CC=C(C=C3)N4CCN(CC4)C)C5=CC=C(C=C5)F",
+        "rdkit_canonical_isomeric": "CC(C)n1cnc(-c2ccc(F)cc2)c1-c1ncc(C(=O)Nc2ccc(N3CCN(C)CC3)cc2)[nH]1"
+      },
+      {
+        "name": "acetaminophen",
+        "group": "negative_10",
+        "in_paso_b_10": true,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": true,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+        "smiles_sent": "CC(=O)Nc1ccc(O)cc1",
+        "rdkit_canonical_isomeric": "CC(=O)Nc1ccc(O)cc1"
+      },
+      {
+        "name": "caffeine",
+        "group": "negative_10",
+        "in_paso_b_10": true,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": false,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+        "smiles_sent": "Cn1cnc2c1c(=O)n(C)c(=O)n2C",
+        "rdkit_canonical_isomeric": "Cn1c(=O)c2c(ncn2C)n(C)c1=O"
+      },
+      {
+        "name": "metformin",
+        "group": "negative_10",
+        "in_paso_b_10": true,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": true,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "XZWYZXLIPXDOLR-UHFFFAOYSA-N",
+        "smiles_sent": "CN(C)C(=N)N=C(N)N",
+        "rdkit_canonical_isomeric": "CN(C)C(=N)N=C(N)N"
+      },
+      {
+        "name": "loratadine",
+        "group": "negative_10",
+        "in_paso_b_10": true,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": true,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "JCCNYMKQOSZNPW-UHFFFAOYSA-N",
+        "smiles_sent": "CCOC(=O)N1CCC(=C2c3ccc(Cl)cc3CCc3cccnc32)CC1",
+        "rdkit_canonical_isomeric": "CCOC(=O)N1CCC(=C2c3ccc(Cl)cc3CCc3cccnc32)CC1"
+      },
+      {
+        "name": "ranitidine",
+        "group": "negative_10",
+        "in_paso_b_10": true,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": true,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "VMXUWOKSQNHOCA-UHFFFAOYSA-N",
+        "smiles_sent": "CNC(=C[N+](=O)[O-])NCCSCc1ccc(CN(C)C)o1",
+        "rdkit_canonical_isomeric": "CNC(=C[N+](=O)[O-])NCCSCc1ccc(CN(C)C)o1"
+      },
+      {
+        "name": "ibuprofen",
+        "group": "negative_10",
+        "in_paso_b_10": false,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": false,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "HEFNNWSXXWATRW-UHFFFAOYSA-N",
+        "smiles_sent": "CC(C)Cc1ccc(cc1)C(C)C(=O)O",
+        "rdkit_canonical_isomeric": "CC(C)Cc1ccc(C(C)C(=O)O)cc1"
+      },
+      {
+        "name": "aspirin",
+        "group": "negative_10",
+        "in_paso_b_10": false,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": true,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+        "smiles_sent": "CC(=O)Oc1ccccc1C(=O)O",
+        "rdkit_canonical_isomeric": "CC(=O)Oc1ccccc1C(=O)O"
+      },
+      {
+        "name": "diphenhydramine",
+        "group": "negative_10",
+        "in_paso_b_10": false,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": true,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "ZZVUWRFHKOJYTH-UHFFFAOYSA-N",
+        "smiles_sent": "CN(C)CCOC(c1ccccc1)c1ccccc1",
+        "rdkit_canonical_isomeric": "CN(C)CCOC(c1ccccc1)c1ccccc1"
+      },
+      {
+        "name": "warfarin",
+        "group": "negative_10",
+        "in_paso_b_10": false,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": false,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "PJVWKTKQMONHTI-UHFFFAOYSA-N",
+        "smiles_sent": "CC(=O)CC(c1ccccc1)C1=C(O)c2ccccc2OC1=O",
+        "rdkit_canonical_isomeric": "CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O"
+      },
+      {
+        "name": "propranolol",
+        "group": "negative_10",
+        "in_paso_b_10": false,
+        "valid_rdkit": true,
+        "exact_rdkit_canonical_match": true,
+        "is_desalted_parent": true,
+        "has_dot_salt": false,
+        "inchikey_sent": "AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+        "smiles_sent": "CC(C)NCC(O)COc1cccc2ccccc12",
+        "rdkit_canonical_isomeric": "CC(C)NCC(O)COc1cccc2ccccc12"
+      }
+    ]
+  },
+  "clinical_4_structural_diversity": {
+    "n_pairs": 6,
+    "mean_tanimoto": 0.0911,
+    "median_tanimoto": 0.0908,
+    "max_tanimoto": 0.1351,
+    "min_tanimoto": 0.0513,
+    "pairs": [
+      {
+        "pair": "nintedanib vs pirfenidone",
+        "tanimoto": 0.1351
+      },
+      {
+        "pair": "nintedanib vs nerandomilast",
+        "tanimoto": 0.0631
+      },
+      {
+        "pair": "nintedanib vs treprostinil",
+        "tanimoto": 0.1154
+      },
+      {
+        "pair": "pirfenidone vs nerandomilast",
+        "tanimoto": 0.0513
+      },
+      {
+        "pair": "pirfenidone vs treprostinil",
+        "tanimoto": 0.0959
+      },
+      {
+        "pair": "nerandomilast vs treprostinil",
+        "tanimoto": 0.0857
+      }
+    ]
+  },
+  "tanimoto_loo_roc_auc": {
+    "paso_b_n9_4clin_vs_5neg": {
+      "metrics": {
+        "max_tanimoto_to_pos": {
+          "roc_auc": 0.35,
+          "ci95_low": 0.0,
+          "ci95_high": 0.8,
+          "n_pos": 4,
+          "n_neg": 5
+        },
+        "mean_tanimoto_to_pos": {
+          "roc_auc": 0.4,
+          "ci95_low": 0.0,
+          "ci95_high": 0.8,
+          "n_pos": 4,
+          "n_neg": 5
+        }
+      },
+      "per_drug_scores": {
+        "nintedanib": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.1045
+        },
+        "pirfenidone": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.0941
+        },
+        "nerandomilast": {
+          "max_tanimoto_to_pos": 0.0857,
+          "mean_tanimoto_to_pos": 0.0667
+        },
+        "treprostinil": {
+          "max_tanimoto_to_pos": 0.1154,
+          "mean_tanimoto_to_pos": 0.099
+        },
+        "acetaminophen": {
+          "max_tanimoto_to_pos": 0.1765,
+          "mean_tanimoto_to_pos": 0.1227
+        },
+        "caffeine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.1004
+        },
+        "metformin": {
+          "max_tanimoto_to_pos": 0.0694,
+          "mean_tanimoto_to_pos": 0.034
+        },
+        "loratadine": {
+          "max_tanimoto_to_pos": 0.1684,
+          "mean_tanimoto_to_pos": 0.1526
+        },
+        "ranitidine": {
+          "max_tanimoto_to_pos": 0.1053,
+          "mean_tanimoto_to_pos": 0.0799
+        }
+      }
+    },
+    "paso_b_n10_4clin_vs_rest_incl_rentosertib": {
+      "metrics": {
+        "max_tanimoto_to_pos": {
+          "roc_auc": 0.375,
+          "ci95_low": 0.0417,
+          "ci95_high": 0.7917,
+          "n_pos": 4,
+          "n_neg": 6
+        },
+        "mean_tanimoto_to_pos": {
+          "roc_auc": 0.3333,
+          "ci95_low": 0.0,
+          "ci95_high": 0.75,
+          "n_pos": 4,
+          "n_neg": 6
+        }
+      },
+      "per_drug_scores": {
+        "nintedanib": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.1045
+        },
+        "pirfenidone": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.0941
+        },
+        "nerandomilast": {
+          "max_tanimoto_to_pos": 0.0857,
+          "mean_tanimoto_to_pos": 0.0667
+        },
+        "treprostinil": {
+          "max_tanimoto_to_pos": 0.1154,
+          "mean_tanimoto_to_pos": 0.099
+        },
+        "rentosertib": {
+          "max_tanimoto_to_pos": 0.1308,
+          "mean_tanimoto_to_pos": 0.1118
+        },
+        "acetaminophen": {
+          "max_tanimoto_to_pos": 0.1765,
+          "mean_tanimoto_to_pos": 0.1227
+        },
+        "caffeine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.1004
+        },
+        "metformin": {
+          "max_tanimoto_to_pos": 0.0694,
+          "mean_tanimoto_to_pos": 0.034
+        },
+        "loratadine": {
+          "max_tanimoto_to_pos": 0.1684,
+          "mean_tanimoto_to_pos": 0.1526
+        },
+        "ranitidine": {
+          "max_tanimoto_to_pos": 0.1053,
+          "mean_tanimoto_to_pos": 0.0799
+        }
+      }
+    },
+    "paso_b_n10_5pos_vs_5neg_ref_4clin": {
+      "metrics": {
+        "max_tanimoto_to_pos": {
+          "roc_auc": 0.36,
+          "ci95_low": 0.0,
+          "ci95_high": 0.8,
+          "n_pos": 5,
+          "n_neg": 5
+        },
+        "mean_tanimoto_to_pos": {
+          "roc_auc": 0.44,
+          "ci95_low": 0.08,
+          "ci95_high": 0.84,
+          "n_pos": 5,
+          "n_neg": 5
+        }
+      },
+      "per_drug_scores": {
+        "nintedanib": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.1045
+        },
+        "pirfenidone": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.0941
+        },
+        "nerandomilast": {
+          "max_tanimoto_to_pos": 0.0857,
+          "mean_tanimoto_to_pos": 0.0667
+        },
+        "treprostinil": {
+          "max_tanimoto_to_pos": 0.1154,
+          "mean_tanimoto_to_pos": 0.099
+        },
+        "rentosertib": {
+          "max_tanimoto_to_pos": 0.1308,
+          "mean_tanimoto_to_pos": 0.1118
+        },
+        "acetaminophen": {
+          "max_tanimoto_to_pos": 0.1765,
+          "mean_tanimoto_to_pos": 0.1227
+        },
+        "caffeine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.1004
+        },
+        "metformin": {
+          "max_tanimoto_to_pos": 0.0694,
+          "mean_tanimoto_to_pos": 0.034
+        },
+        "loratadine": {
+          "max_tanimoto_to_pos": 0.1684,
+          "mean_tanimoto_to_pos": 0.1526
+        },
+        "ranitidine": {
+          "max_tanimoto_to_pos": 0.1053,
+          "mean_tanimoto_to_pos": 0.0799
+        }
+      }
+    },
+    "paso_b_n10_5pos_vs_5neg_ref_5pos": {
+      "metrics": {
+        "max_tanimoto_to_pos": {
+          "roc_auc": 0.4,
+          "ci95_low": 0.0,
+          "ci95_high": 0.8,
+          "n_pos": 5,
+          "n_neg": 5
+        },
+        "mean_tanimoto_to_pos": {
+          "roc_auc": 0.44,
+          "ci95_low": 0.08,
+          "ci95_high": 0.84,
+          "n_pos": 5,
+          "n_neg": 5
+        }
+      },
+      "per_drug_scores": {
+        "nintedanib": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.1111
+        },
+        "pirfenidone": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.093
+        },
+        "nerandomilast": {
+          "max_tanimoto_to_pos": 0.1121,
+          "mean_tanimoto_to_pos": 0.0781
+        },
+        "treprostinil": {
+          "max_tanimoto_to_pos": 0.1154,
+          "mean_tanimoto_to_pos": 0.1028
+        },
+        "rentosertib": {
+          "max_tanimoto_to_pos": 0.1308,
+          "mean_tanimoto_to_pos": 0.1118
+        },
+        "acetaminophen": {
+          "max_tanimoto_to_pos": 0.1765,
+          "mean_tanimoto_to_pos": 0.1329
+        },
+        "caffeine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.1037
+        },
+        "metformin": {
+          "max_tanimoto_to_pos": 0.0694,
+          "mean_tanimoto_to_pos": 0.0325
+        },
+        "loratadine": {
+          "max_tanimoto_to_pos": 0.1684,
+          "mean_tanimoto_to_pos": 0.1554
+        },
+        "ranitidine": {
+          "max_tanimoto_to_pos": 0.1053,
+          "mean_tanimoto_to_pos": 0.0803
+        }
+      }
+    },
+    "paso_a_n14_4clin_vs_10neg": {
+      "metrics": {
+        "max_tanimoto_to_pos": {
+          "roc_auc": 0.175,
+          "ci95_low": 0.0,
+          "ci95_high": 0.4,
+          "n_pos": 4,
+          "n_neg": 10
+        },
+        "mean_tanimoto_to_pos": {
+          "roc_auc": 0.2,
+          "ci95_low": 0.0,
+          "ci95_high": 0.45,
+          "n_pos": 4,
+          "n_neg": 10
+        }
+      },
+      "per_drug_scores": {
+        "nintedanib": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.1045
+        },
+        "pirfenidone": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.0941
+        },
+        "nerandomilast": {
+          "max_tanimoto_to_pos": 0.0857,
+          "mean_tanimoto_to_pos": 0.0667
+        },
+        "treprostinil": {
+          "max_tanimoto_to_pos": 0.1154,
+          "mean_tanimoto_to_pos": 0.099
+        },
+        "acetaminophen": {
+          "max_tanimoto_to_pos": 0.1765,
+          "mean_tanimoto_to_pos": 0.1227
+        },
+        "caffeine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.1004
+        },
+        "metformin": {
+          "max_tanimoto_to_pos": 0.0694,
+          "mean_tanimoto_to_pos": 0.034
+        },
+        "loratadine": {
+          "max_tanimoto_to_pos": 0.1684,
+          "mean_tanimoto_to_pos": 0.1526
+        },
+        "ranitidine": {
+          "max_tanimoto_to_pos": 0.1053,
+          "mean_tanimoto_to_pos": 0.0799
+        },
+        "ibuprofen": {
+          "max_tanimoto_to_pos": 0.1571,
+          "mean_tanimoto_to_pos": 0.1274
+        },
+        "aspirin": {
+          "max_tanimoto_to_pos": 0.2,
+          "mean_tanimoto_to_pos": 0.1446
+        },
+        "diphenhydramine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.13
+        },
+        "warfarin": {
+          "max_tanimoto_to_pos": 0.1731,
+          "mean_tanimoto_to_pos": 0.126
+        },
+        "propranolol": {
+          "max_tanimoto_to_pos": 0.1974,
+          "mean_tanimoto_to_pos": 0.1306
+        }
+      }
+    },
+    "paso_a_n15_4clin_vs_rest_incl_rentosertib": {
+      "metrics": {
+        "max_tanimoto_to_pos": {
+          "roc_auc": 0.2045,
+          "ci95_low": 0.0,
+          "ci95_high": 0.4545,
+          "n_pos": 4,
+          "n_neg": 11
+        },
+        "mean_tanimoto_to_pos": {
+          "roc_auc": 0.1818,
+          "ci95_low": 0.0,
+          "ci95_high": 0.4545,
+          "n_pos": 4,
+          "n_neg": 11
+        }
+      },
+      "per_drug_scores": {
+        "nintedanib": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.1045
+        },
+        "pirfenidone": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.0941
+        },
+        "nerandomilast": {
+          "max_tanimoto_to_pos": 0.0857,
+          "mean_tanimoto_to_pos": 0.0667
+        },
+        "treprostinil": {
+          "max_tanimoto_to_pos": 0.1154,
+          "mean_tanimoto_to_pos": 0.099
+        },
+        "rentosertib": {
+          "max_tanimoto_to_pos": 0.1308,
+          "mean_tanimoto_to_pos": 0.1118
+        },
+        "acetaminophen": {
+          "max_tanimoto_to_pos": 0.1765,
+          "mean_tanimoto_to_pos": 0.1227
+        },
+        "caffeine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.1004
+        },
+        "metformin": {
+          "max_tanimoto_to_pos": 0.0694,
+          "mean_tanimoto_to_pos": 0.034
+        },
+        "loratadine": {
+          "max_tanimoto_to_pos": 0.1684,
+          "mean_tanimoto_to_pos": 0.1526
+        },
+        "ranitidine": {
+          "max_tanimoto_to_pos": 0.1053,
+          "mean_tanimoto_to_pos": 0.0799
+        },
+        "ibuprofen": {
+          "max_tanimoto_to_pos": 0.1571,
+          "mean_tanimoto_to_pos": 0.1274
+        },
+        "aspirin": {
+          "max_tanimoto_to_pos": 0.2,
+          "mean_tanimoto_to_pos": 0.1446
+        },
+        "diphenhydramine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.13
+        },
+        "warfarin": {
+          "max_tanimoto_to_pos": 0.1731,
+          "mean_tanimoto_to_pos": 0.126
+        },
+        "propranolol": {
+          "max_tanimoto_to_pos": 0.1974,
+          "mean_tanimoto_to_pos": 0.1306
+        }
+      }
+    },
+    "paso_a_n15_5pos_vs_10neg_ref_4clin": {
+      "metrics": {
+        "max_tanimoto_to_pos": {
+          "roc_auc": 0.18,
+          "ci95_low": 0.0,
+          "ci95_high": 0.4,
+          "n_pos": 5,
+          "n_neg": 10
+        },
+        "mean_tanimoto_to_pos": {
+          "roc_auc": 0.22,
+          "ci95_low": 0.0,
+          "ci95_high": 0.48,
+          "n_pos": 5,
+          "n_neg": 10
+        }
+      },
+      "per_drug_scores": {
+        "nintedanib": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.1045
+        },
+        "pirfenidone": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.0941
+        },
+        "nerandomilast": {
+          "max_tanimoto_to_pos": 0.0857,
+          "mean_tanimoto_to_pos": 0.0667
+        },
+        "treprostinil": {
+          "max_tanimoto_to_pos": 0.1154,
+          "mean_tanimoto_to_pos": 0.099
+        },
+        "rentosertib": {
+          "max_tanimoto_to_pos": 0.1308,
+          "mean_tanimoto_to_pos": 0.1118
+        },
+        "acetaminophen": {
+          "max_tanimoto_to_pos": 0.1765,
+          "mean_tanimoto_to_pos": 0.1227
+        },
+        "caffeine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.1004
+        },
+        "metformin": {
+          "max_tanimoto_to_pos": 0.0694,
+          "mean_tanimoto_to_pos": 0.034
+        },
+        "loratadine": {
+          "max_tanimoto_to_pos": 0.1684,
+          "mean_tanimoto_to_pos": 0.1526
+        },
+        "ranitidine": {
+          "max_tanimoto_to_pos": 0.1053,
+          "mean_tanimoto_to_pos": 0.0799
+        },
+        "ibuprofen": {
+          "max_tanimoto_to_pos": 0.1571,
+          "mean_tanimoto_to_pos": 0.1274
+        },
+        "aspirin": {
+          "max_tanimoto_to_pos": 0.2,
+          "mean_tanimoto_to_pos": 0.1446
+        },
+        "diphenhydramine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.13
+        },
+        "warfarin": {
+          "max_tanimoto_to_pos": 0.1731,
+          "mean_tanimoto_to_pos": 0.126
+        },
+        "propranolol": {
+          "max_tanimoto_to_pos": 0.1974,
+          "mean_tanimoto_to_pos": 0.1306
+        }
+      }
+    },
+    "paso_a_n15_5pos_vs_10neg_ref_5pos": {
+      "metrics": {
+        "max_tanimoto_to_pos": {
+          "roc_auc": 0.2,
+          "ci95_low": 0.0,
+          "ci95_high": 0.5,
+          "n_pos": 5,
+          "n_neg": 10
+        },
+        "mean_tanimoto_to_pos": {
+          "roc_auc": 0.22,
+          "ci95_low": 0.0,
+          "ci95_high": 0.48,
+          "n_pos": 5,
+          "n_neg": 10
+        }
+      },
+      "per_drug_scores": {
+        "nintedanib": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.1111
+        },
+        "pirfenidone": {
+          "max_tanimoto_to_pos": 0.1351,
+          "mean_tanimoto_to_pos": 0.093
+        },
+        "nerandomilast": {
+          "max_tanimoto_to_pos": 0.1121,
+          "mean_tanimoto_to_pos": 0.0781
+        },
+        "treprostinil": {
+          "max_tanimoto_to_pos": 0.1154,
+          "mean_tanimoto_to_pos": 0.1028
+        },
+        "rentosertib": {
+          "max_tanimoto_to_pos": 0.1308,
+          "mean_tanimoto_to_pos": 0.1118
+        },
+        "acetaminophen": {
+          "max_tanimoto_to_pos": 0.1765,
+          "mean_tanimoto_to_pos": 0.1329
+        },
+        "caffeine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.1037
+        },
+        "metformin": {
+          "max_tanimoto_to_pos": 0.0694,
+          "mean_tanimoto_to_pos": 0.0325
+        },
+        "loratadine": {
+          "max_tanimoto_to_pos": 0.1684,
+          "mean_tanimoto_to_pos": 0.1554
+        },
+        "ranitidine": {
+          "max_tanimoto_to_pos": 0.1053,
+          "mean_tanimoto_to_pos": 0.0803
+        },
+        "ibuprofen": {
+          "max_tanimoto_to_pos": 0.1571,
+          "mean_tanimoto_to_pos": 0.1253
+        },
+        "aspirin": {
+          "max_tanimoto_to_pos": 0.2,
+          "mean_tanimoto_to_pos": 0.1365
+        },
+        "diphenhydramine": {
+          "max_tanimoto_to_pos": 0.1667,
+          "mean_tanimoto_to_pos": 0.1164
+        },
+        "warfarin": {
+          "max_tanimoto_to_pos": 0.1731,
+          "mean_tanimoto_to_pos": 0.1186
+        },
+        "propranolol": {
+          "max_tanimoto_to_pos": 0.1974,
+          "mean_tanimoto_to_pos": 0.1277
+        }
+      }
+    }
+  },
+  "sensitivity_pubchem_nintedanib": {
+    "nintedanib_sent_vs_pubchem_tanimoto": 0.5823,
+    "nintedanib_pubchem_inchikey": "XZXHXSATPCNXJR-ZIADKAODSA-N",
+    "clinical4_diversity_with_pubchem_nint": {
+      "mean_tanimoto": 0.0965,
+      "max_tanimoto": 0.1308
+    },
+    "paso_a_n14_4clin_vs_10neg_max": {
+      "roc_auc": 0.175,
+      "ci95_low": 0.0,
+      "ci95_high": 0.4,
+      "n_pos": 4,
+      "n_neg": 10
+    },
+    "paso_a_n15_5pos_vs_10neg_ref4_max": {
+      "roc_auc": 0.33,
+      "ci95_low": 0.0,
+      "ci95_high": 0.66,
+      "n_pos": 5,
+      "n_neg": 10
+    },
+    "paso_b_n9_4clin_vs_5neg_max": {
+      "roc_auc": 0.35,
+      "ci95_low": 0.0,
+      "ci95_high": 0.8,
+      "n_pos": 4,
+      "n_neg": 5
+    }
+  },
+  "tanimoto_matrix_15x15": {
+    "nintedanib": {
+      "nintedanib": 1.0,
+      "pirfenidone": 0.1351,
+      "nerandomilast": 0.0631,
+      "treprostinil": 0.1154,
+      "rentosertib": 0.1308,
+      "acetaminophen": 0.1765,
+      "caffeine": 0.0625,
+      "metformin": 0.0694,
+      "loratadine": 0.1684,
+      "ranitidine": 0.1053,
+      "ibuprofen": 0.1486,
+      "aspirin": 0.1507,
+      "diphenhydramine": 0.1644,
+      "warfarin": 0.1412,
+      "propranolol": 0.1176
+    },
+    "pirfenidone": {
+      "nintedanib": 0.1351,
+      "pirfenidone": 1.0,
+      "nerandomilast": 0.0513,
+      "treprostinil": 0.0959,
+      "rentosertib": 0.0897,
+      "acetaminophen": 0.1282,
+      "caffeine": 0.1667,
+      "metformin": 0.025,
+      "loratadine": 0.1194,
+      "ranitidine": 0.0781,
+      "ibuprofen": 0.1395,
+      "aspirin": 0.2,
+      "diphenhydramine": 0.1667,
+      "warfarin": 0.1731,
+      "propranolol": 0.1132
+    },
+    "nerandomilast": {
+      "nintedanib": 0.0631,
+      "pirfenidone": 0.0513,
+      "nerandomilast": 1.0,
+      "treprostinil": 0.0857,
+      "rentosertib": 0.1121,
+      "acetaminophen": 0.0685,
+      "caffeine": 0.0779,
+      "metformin": 0.0135,
+      "loratadine": 0.1596,
+      "ranitidine": 0.0619,
+      "ibuprofen": 0.0641,
+      "aspirin": 0.0513,
+      "diphenhydramine": 0.0641,
+      "warfarin": 0.0556,
+      "propranolol": 0.0941
+    },
+    "treprostinil": {
+      "nintedanib": 0.1154,
+      "pirfenidone": 0.0959,
+      "nerandomilast": 0.0857,
+      "treprostinil": 1.0,
+      "rentosertib": 0.1143,
+      "acetaminophen": 0.1176,
+      "caffeine": 0.0946,
+      "metformin": 0.0282,
+      "loratadine": 0.163,
+      "ranitidine": 0.0745,
+      "ibuprofen": 0.1571,
+      "aspirin": 0.1765,
+      "diphenhydramine": 0.125,
+      "warfarin": 0.1341,
+      "propranolol": 0.1974
+    },
+    "rentosertib": {
+      "nintedanib": 0.1308,
+      "pirfenidone": 0.0897,
+      "nerandomilast": 0.1121,
+      "treprostinil": 0.1143,
+      "rentosertib": 1.0,
+      "acetaminophen": 0.1739,
+      "caffeine": 0.1169,
+      "metformin": 0.0263,
+      "loratadine": 0.1667,
+      "ranitidine": 0.0816,
+      "ibuprofen": 0.1169,
+      "aspirin": 0.1039,
+      "diphenhydramine": 0.0617,
+      "warfarin": 0.0889,
+      "propranolol": 0.1163
+    },
+    "acetaminophen": {
+      "nintedanib": 0.1765,
+      "pirfenidone": 0.1282,
+      "nerandomilast": 0.0685,
+      "treprostinil": 0.1176,
+      "rentosertib": 0.1739,
+      "acetaminophen": 1.0,
+      "caffeine": 0.0976,
+      "metformin": 0.0571,
+      "loratadine": 0.1094,
+      "ranitidine": 0.1207,
+      "ibuprofen": 0.1842,
+      "aspirin": 0.2222,
+      "diphenhydramine": 0.0976,
+      "warfarin": 0.1875,
+      "propranolol": 0.1224
+    },
+    "caffeine": {
+      "nintedanib": 0.0625,
+      "pirfenidone": 0.1667,
+      "nerandomilast": 0.0779,
+      "treprostinil": 0.0946,
+      "rentosertib": 0.1169,
+      "acetaminophen": 0.0976,
+      "caffeine": 1.0,
+      "metformin": 0.0244,
+      "loratadine": 0.1014,
+      "ranitidine": 0.0606,
+      "ibuprofen": 0.087,
+      "aspirin": 0.0889,
+      "diphenhydramine": 0.0638,
+      "warfarin": 0.0877,
+      "propranolol": 0.0714
+    },
+    "metformin": {
+      "nintedanib": 0.0694,
+      "pirfenidone": 0.025,
+      "nerandomilast": 0.0135,
+      "treprostinil": 0.0282,
+      "rentosertib": 0.0263,
+      "acetaminophen": 0.0571,
+      "caffeine": 0.0244,
+      "metformin": 1.0,
+      "loratadine": 0.0303,
+      "ranitidine": 0.069,
+      "ibuprofen": 0.05,
+      "aspirin": 0.0513,
+      "diphenhydramine": 0.0769,
+      "warfarin": 0.0385,
+      "propranolol": 0.0612
+    },
+    "loratadine": {
+      "nintedanib": 0.1684,
+      "pirfenidone": 0.1194,
+      "nerandomilast": 0.1596,
+      "treprostinil": 0.163,
+      "rentosertib": 0.1667,
+      "acetaminophen": 0.1094,
+      "caffeine": 0.1014,
+      "metformin": 0.0303,
+      "loratadine": 1.0,
+      "ranitidine": 0.0787,
+      "ibuprofen": 0.1176,
+      "aspirin": 0.1364,
+      "diphenhydramine": 0.1014,
+      "warfarin": 0.1139,
+      "propranolol": 0.1169
+    },
+    "ranitidine": {
+      "nintedanib": 0.1053,
+      "pirfenidone": 0.0781,
+      "nerandomilast": 0.0619,
+      "treprostinil": 0.0745,
+      "rentosertib": 0.0816,
+      "acetaminophen": 0.1207,
+      "caffeine": 0.0606,
+      "metformin": 0.069,
+      "loratadine": 0.0787,
+      "ranitidine": 1.0,
+      "ibuprofen": 0.1111,
+      "aspirin": 0.0952,
+      "diphenhydramine": 0.129,
+      "warfarin": 0.1233,
+      "propranolol": 0.0959
+    },
+    "ibuprofen": {
+      "nintedanib": 0.1486,
+      "pirfenidone": 0.1395,
+      "nerandomilast": 0.0641,
+      "treprostinil": 0.1571,
+      "rentosertib": 0.1169,
+      "acetaminophen": 0.1842,
+      "caffeine": 0.087,
+      "metformin": 0.05,
+      "loratadine": 0.1176,
+      "ranitidine": 0.1111,
+      "ibuprofen": 1.0,
+      "aspirin": 0.1951,
+      "diphenhydramine": 0.1905,
+      "warfarin": 0.2157,
+      "propranolol": 0.1538
+    },
+    "aspirin": {
+      "nintedanib": 0.1507,
+      "pirfenidone": 0.2,
+      "nerandomilast": 0.0513,
+      "treprostinil": 0.1765,
+      "rentosertib": 0.1039,
+      "acetaminophen": 0.2222,
+      "caffeine": 0.0889,
+      "metformin": 0.0513,
+      "loratadine": 0.1364,
+      "ranitidine": 0.0952,
+      "ibuprofen": 0.1951,
+      "aspirin": 1.0,
+      "diphenhydramine": 0.1951,
+      "warfarin": 0.2449,
+      "propranolol": 0.2041
+    },
+    "diphenhydramine": {
+      "nintedanib": 0.1644,
+      "pirfenidone": 0.1667,
+      "nerandomilast": 0.0641,
+      "treprostinil": 0.125,
+      "rentosertib": 0.0617,
+      "acetaminophen": 0.0976,
+      "caffeine": 0.0638,
+      "metformin": 0.0769,
+      "loratadine": 0.1014,
+      "ranitidine": 0.129,
+      "ibuprofen": 0.1905,
+      "aspirin": 0.1951,
+      "diphenhydramine": 1.0,
+      "warfarin": 0.2157,
+      "propranolol": 0.1765
+    },
+    "warfarin": {
+      "nintedanib": 0.1412,
+      "pirfenidone": 0.1731,
+      "nerandomilast": 0.0556,
+      "treprostinil": 0.1341,
+      "rentosertib": 0.0889,
+      "acetaminophen": 0.1875,
+      "caffeine": 0.0877,
+      "metformin": 0.0385,
+      "loratadine": 0.1139,
+      "ranitidine": 0.1233,
+      "ibuprofen": 0.2157,
+      "aspirin": 0.2449,
+      "diphenhydramine": 0.2157,
+      "warfarin": 1.0,
+      "propranolol": 0.1803
+    },
+    "propranolol": {
+      "nintedanib": 0.1176,
+      "pirfenidone": 0.1132,
+      "nerandomilast": 0.0941,
+      "treprostinil": 0.1974,
+      "rentosertib": 0.1163,
+      "acetaminophen": 0.1224,
+      "caffeine": 0.0714,
+      "metformin": 0.0612,
+      "loratadine": 0.1169,
+      "ranitidine": 0.0959,
+      "ibuprofen": 0.1538,
+      "aspirin": 0.2041,
+      "diphenhydramine": 0.1765,
+      "warfarin": 0.1803,
+      "propranolol": 1.0
+    }
+  }
+}
