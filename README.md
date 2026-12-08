@@ -1,8 +1,8 @@
 # `cellgemma-ipf-benchmark` — IPF Single-Cell Perturbation & Alveolar Safety Benchmark
 
-**Author:** Tomás Mallaina Montalbán — Independent Researcher  
+**Author:** Tomás Mallaina Montalbán — Independent Researcher ([ORCID: 0009-0000-6823-4741](https://orcid.org/0009-0000-6823-4741))  
+**Methods Preprint (Zenodo):** https://doi.org/10.5281/zenodo.24980794  
 **Prospective Preregistration (2027–2029 Clinical Readouts, Zenodo):** https://doi.org/10.5281/zenodo.24960478  
-**Methods Preprint:** *To be linked here upon bioRxiv deposit.*  
 **License:** Apache License 2.0 ([LICENSE](LICENSE))
 
 ---
@@ -28,3 +28,32 @@ This repository contains exclusively public human single-cell lung atlas workflo
 ## Governance & Data Scope
 
 All data, reference controls, and scripts in this repository derive strictly from public single-cell lung atlases (`GSE135893`, `GSE136831`) and public clinical control drugs. Downstream proprietary screening and translational prioritization pipelines are maintained separately under confidential IP governance.
+
+---
+
+## Citation
+
+If you use this benchmark, code, or methodology, please cite the methods preprint and/or prospective preregistration:
+
+- **Methods Preprint:** Mallaina Montalbán, T. (2026). *Zero-Shot Single-Cell Perturbation Benchmarking and Alveolar Epithelial Safety Gating for Idiopathic Pulmonary Fibrosis with CellGemma-E4B*. Zenodo. https://doi.org/10.5281/zenodo.24980794
+- **Prospective Preregistration (2027–2029):** Mallaina Montalbán, T. (2026). *Prospective Single-Cell Perturbation Predictions for 2027–2029 Idiopathic Pulmonary Fibrosis Clinical Trial Readouts*. Zenodo. https://doi.org/10.5281/zenodo.24960478
+
+```bibtex
+@misc{mallaina_montalban_2026_cellgemma_ipf_preprint,
+  author       = {Mallaina Montalb{\'a}n, Tom{\'a}s},
+  title        = {Zero-Shot Single-Cell Perturbation Benchmarking and Alveolar Epithelial Safety Gating for Idiopathic Pulmonary Fibrosis with CellGemma-E4B},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24980794},
+  url          = {https://doi.org/10.5281/zenodo.24980794}
+}
+
+@misc{mallaina_montalban_2026_cellgemma_ipf_prereg,
+  author       = {Mallaina Montalb{\'a}n, Tom{\'a}s},
+  title        = {Prospective Single-Cell Perturbation Predictions for 2027--2029 Idiopathic Pulmonary Fibrosis Clinical Trial Readouts},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24960478},
+  url          = {https://doi.org/10.5281/zenodo.24960478}
+}
+```
