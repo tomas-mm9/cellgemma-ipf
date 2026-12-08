@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-07T12:49:36.874878+00:00",
+  "external_cohort": "Adams et al. 2020 (Sci Adv, GSE136831, 312,928 cells)",
+  "primary_atlas": "Habermann et al. 2020 (Sci Adv, GSE135893)",
+  "zero_raw_disk_footprint": true,
+  "streaming_seconds": 1414.3,
+  "total_wall_seconds": 1420.7,
+  "states": {
+    "myofibroblast_cthrc1": {
+      "adams_case_donors": 27,
+      "adams_ctrl_donors": 14,
+      "adams_case_cells": 4303,
+      "adams_ctrl_cells": 983,
+      "n_shared_signature_genes": 281,
+      "spearman_rho_log2fc": 0.7908,
+      "pearson_r_log2fc": 0.7572,
+      "directional_concordance_pct": 89.0,
+      "up_concordance_pct": 94.6,
+      "down_concordance_pct": 82.7,
+      "markers": {
+        "CTHRC1": {
+          "adams_mean_log1cpm": 5.688,
+          "adams_log2fc_ipf_vs_ctrl": 2.593
+        },
+        "ACTA2": {
+          "adams_mean_log1cpm": 3.811,
+          "adams_log2fc_ipf_vs_ctrl": 1.656
+        },
+        "COL1A1": {
+          "adams_mean_log1cpm": 7.998,
+          "adams_log2fc_ipf_vs_ctrl": 2.311
+        },
+        "COL3A1": {
+          "adams_mean_log1cpm": 7.815,
+          "adams_log2fc_ipf_vs_ctrl": 1.912
+        },
+        "POSTN": {
+          "adams_mean_log1cpm": 5.654,
+          "adams_log2fc_ipf_vs_ctrl": 6.45
+        },
+        "TIMP1": {
+          "adams_mean_log1cpm": 8.142,
+          "adams_log2fc_ipf_vs_ctrl": 0.089
+        },
+        "SERPINE1": {
+          "adams_mean_log1cpm": 6.798,
+          "adams_log2fc_ipf_vs_ctrl": 1.081
+        }
+      },
+      "panel_10_mean_log1cpm": {
+        "CTHRC1": 5.688,
+        "COL1A1": 7.998,
+        "POSTN": 5.654,
+        "KRT17": 1.212,
+        "MMP7": 1.315,
+        "ITGB6": 2.172,
+        "SPP1": 3.127,
+        "GPNMB": 5.276,
+        "SFTPC": 1.842,
+        "SFTPB": 2.323
+      }
+    },
+    "aberrant_basaloid_krt17": {
+      "adams_case_donors": 10,
+      "adams_ctrl_donors": 18,
+      "adams_case_cells": 366,
+      "adams_ctrl_cells": 3234,
+      "n_shared_signature_genes": 289,
+      "spearman_rho_log2fc": 0.9353,
+      "pearson_r_log2fc": 0.9488,
+      "directional_concordance_pct": 98.3,
+      "up_concordance_pct": 98.6,
+      "down_concordance_pct": 97.9,
+      "markers": {
+        "KRT17": {
+          "adams_mean_log1cpm": 7.699,
+          "adams_log2fc_ipf_vs_ctrl": 5.513
+        },
+        "MMP7": {
+          "adams_mean_log1cpm": 7.471,
+          "adams_log2fc_ipf_vs_ctrl": 7.82
+        },
+        "ITGB6": {
+          "adams_mean_log1cpm": 6.4,
+          "adams_log2fc_ipf_vs_ctrl": 1.618
+        },
+        "TP63": {
+          "adams_mean_log1cpm": 5.926,
+          "adams_log2fc_ipf_vs_ctrl": 4.732
+        },
+        "GDF15": {
+          "adams_mean_log1cpm": 6.575,
+          "adams_log2fc_ipf_vs_ctrl": 3.056
+        },
+        "SOX9": {
+          "adams_mean_log1cpm": 4.182,
+          "adams_log2fc_ipf_vs_ctrl": 4.652
+        }
+      },
+      "panel_10_mean_log1cpm": {
+        "CTHRC1": 2.239,
+        "COL1A1": 5.886,
+        "POSTN": 0.702,
+        "KRT17": 7.699,
+        "MMP7": 7.471,
+        "ITGB6": 6.4,
+        "SPP1": 3.322,
+        "GPNMB": 3.096,
+        "SFTPC": 2.238,
+        "SFTPB": 7.21
+      }
+    },
+    "macrophage_spp1": {
+      "adams_case_donors": 32,
+      "adams_ctrl_donors": 28,
+      "adams_case_cells": 60483,
+      "adams_ctrl_cells": 40747,
+      "n_shared_signature_genes": 287,
+      "spearman_rho_log2fc": 0.462,
+      "pearson_r_log2fc": 0.5787,
+      "directional_concordance_pct": 68.3,
+      "up_concordance_pct": 86.0,
+      "down_concordance_pct": 50.7,
+      "markers": {
+        "SPP1": {
+          "adams_mean_log1cpm": 7.508,
+          "adams_log2fc_ipf_vs_ctrl": 3.8
+        },
+        "GPNMB": {
+          "adams_mean_log1cpm": 6.572,
+          "adams_log2fc_ipf_vs_ctrl": 1.084
+        },
+        "TREM2": {
+          "adams_mean_log1cpm": 5.243,
+          "adams_log2fc_ipf_vs_ctrl": 1.233
+        },
+        "LGMN": {
+          "adams_mean_log1cpm": 5.741,
+          "adams_log2fc_ipf_vs_ctrl": 0.912
+        },
+        "CHI3L1": {
+          "adams_mean_log1cpm": 4.536,
+          "adams_log2fc_ipf_vs_ctrl": 3.897
+        },
+        "MMP9": {
+          "adams_mean_log1cpm": 4.55,
+          "adams_log2fc_ipf_vs_ctrl": 2.606
+        },
+        "CCL18": {
+          "adams_mean_log1cpm": 7.669,
+          "adams_log2fc_ipf_vs_ctrl": 2.72
+        }
+      },
+      "panel_10_mean_log1cpm": {
+        "CTHRC1": 0.909,
+        "COL1A1": 1.215,
+        "POSTN": 0.675,
+        "KRT17": 1.189,
+        "MMP7": 4.256,
+        "ITGB6": 1.846,
+        "SPP1": 7.508,
+        "GPNMB": 6.572,
+        "SFTPC": 2.0,
+        "SFTPB": 2.054
+      }
+    },
+    "healthy_at2_homeostatic": {
+      "adams_case_donors": 9,
+      "adams_ctrl_donors": 15,
+      "adams_case_cells": 398,
+      "adams_ctrl_cells": 2617,
+      "n_shared_signature_genes": 278,
+      "spearman_rho_log2fc": 0.6865,
+      "pearson_r_log2fc": 0.7012,
+      "directional_concordance_pct": 74.1,
+      "up_concordance_pct": 92.9,
+      "down_concordance_pct": 55.1,
+      "markers": {
+        "SFTPC": {
+          "adams_mean_log1cpm": 9.813,
+          "adams_log2fc_ipf_vs_ctrl": 0.837
+        },
+        "SFTPB": {
+          "adams_mean_log1cpm": 8.991,
+          "adams_log2fc_ipf_vs_ctrl": 0.354
+        },
+        "SFTPA1": {
+          "adams_mean_log1cpm": 7.999,
+          "adams_log2fc_ipf_vs_ctrl": 0.618
+        },
+        "SFTPA2": {
+          "adams_mean_log1cpm": 8.021,
+          "adams_log2fc_ipf_vs_ctrl": 0.433
+        },
+        "ABCA3": {
+          "adams_mean_log1cpm": 6.293,
+          "adams_log2fc_ipf_vs_ctrl": 0.688
+        },
+        "NKX2-1": {
+          "adams_mean_log1cpm": 0.258,
+          "adams_log2fc_ipf_vs_ctrl": -0.372
+        },
+        "SFTPD": {
+          "adams_mean_log1cpm": 6.256,
+          "adams_log2fc_ipf_vs_ctrl": 0.403
+        },
+        "LPCAT1": {
+          "adams_mean_log1cpm": 5.392,
+          "adams_log2fc_ipf_vs_ctrl": 0.98
+        }
+      },
+      "panel_10_mean_log1cpm": {
+        "CTHRC1": 0.722,
+        "COL1A1": 2.02,
+        "POSTN": 0.22,
+        "KRT17": 1.214,
+        "MMP7": 2.204,
+        "ITGB6": 5.358,
+        "SPP1": 1.054,
+        "GPNMB": 2.554,
+        "SFTPC": 9.813,
+        "SFTPB": 8.991
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Defensive IP / Vault / Secrets guards
+*confidencial*
+*confidential*
+*secret*
+*private*
+*vault*
+*.ots
+*.ots.bak
+*.zip
+*.tar.gz
+*.sha256
+.env
+.env.*
+*.pem
+*.key
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~

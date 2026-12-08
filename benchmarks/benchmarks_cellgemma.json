@@ -1,0 +1,1524 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-06T18:39:58.624505+00:00",
+  "protocol": "ORDEN_OPERATIVA_01B_PASO_C",
+  "model": "google/cellgemma-e4b",
+  "precision": "bf16",
+  "temperature": 0.0,
+  "gpu": "NVIDIA L4",
+  "engine": "transformers",
+  "anchor_lineage": "myofibroblast_cthrc1",
+  "public_controls_only": true,
+  "ccu_accounting": {
+    "measured_ccu_rate_per_hour": 2.73,
+    "ccu_spent_humo_total": 3.18,
+    "wall_seconds_total": 4538.1,
+    "usage_before": "Current balance: 77.47 compute units\nUsage rate: 0.00/hr\nActive assignments: 0",
+    "usage_after": "Current balance: 74.29 compute units\nUsage rate: 0.00/hr\nActive assignments: 0"
+  },
+  "hardware_telemetry": {
+    "paso_a_384_15mols": {
+      "engine": "transformers",
+      "load_seconds": 10.2,
+      "generate_seconds": 544.84,
+      "seconds_per_compound": 36.323,
+      "total_output_tokens": 5144,
+      "tokens_per_second": 9.44,
+      "gpu_memory_utilization": null,
+      "max_num_seqs": 1,
+      "vram_peak_alloc_gb": 16.2,
+      "vram_peak_reserved_gb": 16.75
+    },
+    "paso_b_4096_10mols": {
+      "engine": "transformers",
+      "generate_seconds": 3424.25,
+      "seconds_per_compound": 342.425,
+      "total_output_tokens": 32920,
+      "tokens_per_second": 9.61,
+      "gpu_memory_utilization": null,
+      "max_num_seqs": 1,
+      "vram_peak_alloc_gb": 16.2,
+      "vram_peak_reserved_gb": 16.77
+    },
+    "paso_a_roc_auc_5pos_vs_10neg": 0.52
+  },
+  "greedy_determinism_check": {
+    "n_compared": 10,
+    "max_abs_diff_384_vs_4096_prefix": 0.0,
+    "exact_match": true
+  },
+  "ablation_table": [
+    {
+      "k": 128,
+      "spearman_vs_4096": 0.2699,
+      "pearson_vs_4096": 0.5459,
+      "roc_auc": 0.56,
+      "positives_strictly_below_negatives": false,
+      "mean_positive_score": 0.1812,
+      "mean_negative_score": 0.2016,
+      "positive_rankings": {
+        "nintedanib": {
+          "reversal_score": 0.625,
+          "rank": 10.0,
+          "out_of": 10,
+          "rank_percentile": 100.0,
+          "n_up": 32,
+          "n_down": 32
+        },
+        "pirfenidone": {
+          "reversal_score": -0.25,
+          "rank": 1.0,
+          "out_of": 10,
+          "rank_percentile": 10.0,
+          "n_up": 22,
+          "n_down": 42
+        },
+        "nerandomilast": {
+          "reversal_score": 0.0,
+          "rank": 3.5,
+          "out_of": 10,
+          "rank_percentile": 35.0,
+          "n_up": 32,
+          "n_down": 32
+        },
+        "treprostinil": {
+          "reversal_score": 0.25,
+          "rank": 5.0,
+          "out_of": 10,
+          "rank_percentile": 50.0,
+          "n_up": 32,
+          "n_down": 32
+        },
+        "rentosertib": {
+          "reversal_score": 0.2812,
+          "rank": 6.5,
+          "out_of": 10,
+          "rank_percentile": 65.0,
+          "n_up": 32,
+          "n_down": 32
+        }
+      },
+      "estimated_seconds_per_compound": 15.213
+    },
+    {
+      "k": 256,
+      "spearman_vs_4096": 0.5775,
+      "pearson_vs_4096": 0.4877,
+      "roc_auc": 0.6,
+      "positives_strictly_below_negatives": false,
+      "mean_positive_score": 0.0875,
+      "mean_negative_score": 0.0971,
+      "positive_rankings": {
+        "nintedanib": {
+          "reversal_score": 0.8125,
+          "rank": 10.0,
+          "out_of": 10,
+          "rank_percentile": 100.0,
+          "n_up": 64,
+          "n_down": 64
+        },
+        "pirfenidone": {
+          "reversal_score": -0.25,
+          "rank": 2.0,
+          "out_of": 10,
+          "rank_percentile": 20.0,
+          "n_up": 22,
+          "n_down": 42
+        },
+        "nerandomilast": {
+          "reversal_score": -0.2695,
+          "rank": 1.0,
+          "out_of": 10,
+          "rank_percentile": 10.0,
+          "n_up": 64,
+          "n_down": 64
+        },
+        "treprostinil": {
+          "reversal_score": -0.0859,
+          "rank": 4.0,
+          "out_of": 10,
+          "rank_percentile": 40.0,
+          "n_up": 64,
+          "n_down": 64
+        },
+        "rentosertib": {
+          "reversal_score": 0.2305,
+          "rank": 8.0,
+          "out_of": 10,
+          "rank_percentile": 80.0,
+          "n_up": 64,
+          "n_down": 64
+        }
+      },
+      "estimated_seconds_per_compound": 25.768
+    },
+    {
+      "k": 384,
+      "spearman_vs_4096": 0.5289,
+      "pearson_vs_4096": 0.439,
+      "roc_auc": 0.72,
+      "positives_strictly_below_negatives": false,
+      "mean_positive_score": 0.0339,
+      "mean_negative_score": 0.0844,
+      "positive_rankings": {
+        "nintedanib": {
+          "reversal_score": 0.875,
+          "rank": 10.0,
+          "out_of": 10,
+          "rank_percentile": 100.0,
+          "n_up": 96,
+          "n_down": 96
+        },
+        "pirfenidone": {
+          "reversal_score": -0.25,
+          "rank": 2.0,
+          "out_of": 10,
+          "rank_percentile": 20.0,
+          "n_up": 22,
+          "n_down": 42
+        },
+        "nerandomilast": {
+          "reversal_score": -0.2891,
+          "rank": 1.0,
+          "out_of": 10,
+          "rank_percentile": 10.0,
+          "n_up": 96,
+          "n_down": 96
+        },
+        "treprostinil": {
+          "reversal_score": -0.1458,
+          "rank": 4.0,
+          "out_of": 10,
+          "rank_percentile": 40.0,
+          "n_up": 96,
+          "n_down": 96
+        },
+        "rentosertib": {
+          "reversal_score": -0.0208,
+          "rank": 5.0,
+          "out_of": 10,
+          "rank_percentile": 50.0,
+          "n_up": 96,
+          "n_down": 96
+        }
+      },
+      "estimated_seconds_per_compound": 36.323
+    },
+    {
+      "k": 512,
+      "spearman_vs_4096": 0.5106,
+      "pearson_vs_4096": 0.3944,
+      "roc_auc": 0.6,
+      "positives_strictly_below_negatives": false,
+      "mean_positive_score": -0.0147,
+      "mean_negative_score": -0.0757,
+      "positive_rankings": {
+        "nintedanib": {
+          "reversal_score": 0.7402,
+          "rank": 10.0,
+          "out_of": 10,
+          "rank_percentile": 100.0,
+          "n_up": 128,
+          "n_down": 128
+        },
+        "pirfenidone": {
+          "reversal_score": -0.25,
+          "rank": 3.0,
+          "out_of": 10,
+          "rank_percentile": 30.0,
+          "n_up": 22,
+          "n_down": 42
+        },
+        "nerandomilast": {
+          "reversal_score": -0.291,
+          "rank": 2.0,
+          "out_of": 10,
+          "rank_percentile": 20.0,
+          "n_up": 128,
+          "n_down": 128
+        },
+        "treprostinil": {
+          "reversal_score": -0.2344,
+          "rank": 4.0,
+          "out_of": 10,
+          "rank_percentile": 40.0,
+          "n_up": 128,
+          "n_down": 128
+        },
+        "rentosertib": {
+          "reversal_score": -0.0382,
+          "rank": 6.0,
+          "out_of": 10,
+          "rank_percentile": 60.0,
+          "n_up": 128,
+          "n_down": 128
+        }
+      },
+      "estimated_seconds_per_compound": 46.878
+    },
+    {
+      "k": 768,
+      "spearman_vs_4096": 0.5061,
+      "pearson_vs_4096": 0.3885,
+      "roc_auc": 0.44,
+      "positives_strictly_below_negatives": false,
+      "mean_positive_score": -0.0443,
+      "mean_negative_score": -0.1505,
+      "positive_rankings": {
+        "nintedanib": {
+          "reversal_score": 0.5807,
+          "rank": 10.0,
+          "out_of": 10,
+          "rank_percentile": 100.0,
+          "n_up": 192,
+          "n_down": 192
+        },
+        "pirfenidone": {
+          "reversal_score": -0.25,
+          "rank": 3.5,
+          "out_of": 10,
+          "rank_percentile": 35.0,
+          "n_up": 22,
+          "n_down": 42
+        },
+        "nerandomilast": {
+          "reversal_score": -0.25,
+          "rank": 3.5,
+          "out_of": 10,
+          "rank_percentile": 35.0,
+          "n_up": 192,
+          "n_down": 192
+        },
+        "treprostinil": {
+          "reversal_score": -0.2396,
+          "rank": 5.0,
+          "out_of": 10,
+          "rank_percentile": 50.0,
+          "n_up": 192,
+          "n_down": 192
+        },
+        "rentosertib": {
+          "reversal_score": -0.0625,
+          "rank": 7.0,
+          "out_of": 10,
+          "rank_percentile": 70.0,
+          "n_up": 192,
+          "n_down": 192
+        }
+      },
+      "estimated_seconds_per_compound": 67.989
+    },
+    {
+      "k": 1024,
+      "spearman_vs_4096": 0.2432,
+      "pearson_vs_4096": 0.2795,
+      "roc_auc": 0.32,
+      "positives_strictly_below_negatives": false,
+      "mean_positive_score": 0.0057,
+      "mean_negative_score": -0.1918,
+      "positive_rankings": {
+        "nintedanib": {
+          "reversal_score": 0.4668,
+          "rank": 10.0,
+          "out_of": 10,
+          "rank_percentile": 100.0,
+          "n_up": 256,
+          "n_down": 256
+        },
+        "pirfenidone": {
+          "reversal_score": -0.25,
+          "rank": 3.0,
+          "out_of": 10,
+          "rank_percentile": 30.0,
+          "n_up": 22,
+          "n_down": 42
+        },
+        "nerandomilast": {
+          "reversal_score": 0.0085,
+          "rank": 8.0,
+          "out_of": 10,
+          "rank_percentile": 80.0,
+          "n_up": 256,
+          "n_down": 256
+        },
+        "treprostinil": {
+          "reversal_score": -0.1644,
+          "rank": 5.0,
+          "out_of": 10,
+          "rank_percentile": 50.0,
+          "n_up": 256,
+          "n_down": 256
+        },
+        "rentosertib": {
+          "reversal_score": -0.0323,
+          "rank": 6.0,
+          "out_of": 10,
+          "rank_percentile": 60.0,
+          "n_up": 256,
+          "n_down": 256
+        }
+      },
+      "estimated_seconds_per_compound": 89.099
+    },
+    {
+      "k": 2048,
+      "spearman_vs_4096": 0.7781,
+      "pearson_vs_4096": 0.5463,
+      "roc_auc": 0.28,
+      "positives_strictly_below_negatives": false,
+      "mean_positive_score": -0.031,
+      "mean_negative_score": -0.1705,
+      "positive_rankings": {
+        "nintedanib": {
+          "reversal_score": 0.1861,
+          "rank": 10.0,
+          "out_of": 10,
+          "rank_percentile": 100.0,
+          "n_up": 512,
+          "n_down": 512
+        },
+        "pirfenidone": {
+          "reversal_score": -0.25,
+          "rank": 3.0,
+          "out_of": 10,
+          "rank_percentile": 30.0,
+          "n_up": 22,
+          "n_down": 42
+        },
+        "nerandomilast": {
+          "reversal_score": -0.0923,
+          "rank": 4.0,
+          "out_of": 10,
+          "rank_percentile": 40.0,
+          "n_up": 512,
+          "n_down": 512
+        },
+        "treprostinil": {
+          "reversal_score": -0.0002,
+          "rank": 7.0,
+          "out_of": 10,
+          "rank_percentile": 70.0,
+          "n_up": 512,
+          "n_down": 512
+        },
+        "rentosertib": {
+          "reversal_score": 0.0015,
+          "rank": 9.0,
+          "out_of": 10,
+          "rank_percentile": 90.0,
+          "n_up": 512,
+          "n_down": 512
+        }
+      },
+      "estimated_seconds_per_compound": 173.541
+    },
+    {
+      "k": 4096,
+      "spearman_vs_4096": 1.0,
+      "pearson_vs_4096": 1.0,
+      "roc_auc": 0.42,
+      "positives_strictly_below_negatives": false,
+      "mean_positive_score": -0.0418,
+      "mean_negative_score": -0.0639,
+      "positive_rankings": {
+        "nintedanib": {
+          "reversal_score": 0.1473,
+          "rank": 9.0,
+          "out_of": 10,
+          "rank_percentile": 90.0,
+          "n_up": 1024,
+          "n_down": 1024
+        },
+        "pirfenidone": {
+          "reversal_score": -0.25,
+          "rank": 2.0,
+          "out_of": 10,
+          "rank_percentile": 20.0,
+          "n_up": 22,
+          "n_down": 42
+        },
+        "nerandomilast": {
+          "reversal_score": -0.359,
+          "rank": 1.0,
+          "out_of": 10,
+          "rank_percentile": 10.0,
+          "n_up": 1023,
+          "n_down": 1023
+        },
+        "treprostinil": {
+          "reversal_score": 0.2529,
+          "rank": 10.0,
+          "out_of": 10,
+          "rank_percentile": 100.0,
+          "n_up": 1024,
+          "n_down": 1024
+        },
+        "rentosertib": {
+          "reversal_score": -0.0,
+          "rank": 7.5,
+          "out_of": 10,
+          "rank_percentile": 75.0,
+          "n_up": 1024,
+          "n_down": 1024
+        }
+      },
+      "estimated_seconds_per_compound": 342.425
+    }
+  ],
+  "diagnostic_regimes": {
+    "regime_1_legacy_pooled_fibroblast": {
+      "description": "Original fpi_signatures.json (pooled PLIN2+/HAS1+/Myofibroblasts, raw log2FC without expression floor)",
+      "paso_a_15mols_auc5": 0.52,
+      "optimal_k": 4096,
+      "diagnosis": "Diluted by 1,167 PLIN2+ lipofibroblasts vs 813 Myofibroblasts and low-count lncRNAs (0-4 gene overlap at k=384)."
+    },
+    "regime_2_unbiased_pure_myofibroblasts_expressed": {
+      "description": "100% data-driven Habermann celltype=='Myofibroblasts' (IPF) vs Control Fibroblasts, mean_log1cpm >= 4.0, ranked by log2FC * mean_expr",
+      "paso_a_15mols_auc5": 0.7,
+      "paso_a_15mols_auc4_clinical": 0.775,
+      "ablation_table": [
+        {
+          "k": 128,
+          "spearman_vs_4096": 0.5636,
+          "pearson_vs_4096": 0.7109,
+          "roc_auc": 0.96,
+          "positives_strictly_below_negatives": false,
+          "mean_positive_score": -0.149,
+          "mean_negative_score": 0.2753,
+          "positive_rankings": {
+            "nintedanib": {
+              "reversal_score": -0.0906,
+              "rank": 3.0,
+              "out_of": 10,
+              "rank_percentile": 30.0,
+              "n_up": 32,
+              "n_down": 32
+            },
+            "pirfenidone": {
+              "reversal_score": -0.0703,
+              "rank": 4.0,
+              "out_of": 10,
+              "rank_percentile": 40.0,
+              "n_up": 22,
+              "n_down": 42
+            },
+            "nerandomilast": {
+              "reversal_score": -0.4062,
+              "rank": 1.0,
+              "out_of": 10,
+              "rank_percentile": 10.0,
+              "n_up": 32,
+              "n_down": 32
+            },
+            "treprostinil": {
+              "reversal_score": 0.0535,
+              "rank": 6.0,
+              "out_of": 10,
+              "rank_percentile": 60.0,
+              "n_up": 32,
+              "n_down": 32
+            },
+            "rentosertib": {
+              "reversal_score": -0.2314,
+              "rank": 2.0,
+              "out_of": 10,
+              "rank_percentile": 20.0,
+              "n_up": 32,
+              "n_down": 32
+            }
+          },
+          "estimated_seconds_per_compound": 15.213,
+          "roc_auc_4clinical": 0.95
+        },
+        {
+          "k": 256,
+          "spearman_vs_4096": 0.9152,
+          "pearson_vs_4096": 0.851,
+          "roc_auc": 0.88,
+          "positives_strictly_below_negatives": false,
+          "mean_positive_score": -0.1162,
+          "mean_negative_score": 0.2225,
+          "positive_rankings": {
+            "nintedanib": {
+              "reversal_score": -0.0898,
+              "rank": 2.0,
+              "out_of": 10,
+              "rank_percentile": 20.0,
+              "n_up": 64,
+              "n_down": 64
+            },
+            "pirfenidone": {
+              "reversal_score": -0.0703,
+              "rank": 4.0,
+              "out_of": 10,
+              "rank_percentile": 40.0,
+              "n_up": 22,
+              "n_down": 42
+            },
+            "nerandomilast": {
+              "reversal_score": -0.3609,
+              "rank": 1.0,
+              "out_of": 10,
+              "rank_percentile": 10.0,
+              "n_up": 64,
+              "n_down": 64
+            },
+            "treprostinil": {
+              "reversal_score": -0.0773,
+              "rank": 3.0,
+              "out_of": 10,
+              "rank_percentile": 30.0,
+              "n_up": 64,
+              "n_down": 64
+            },
+            "rentosertib": {
+              "reversal_score": 0.0172,
+              "rank": 8.0,
+              "out_of": 10,
+              "rank_percentile": 80.0,
+              "n_up": 64,
+              "n_down": 64
+            }
+          },
+          "estimated_seconds_per_compound": 25.768,
+          "roc_auc_4clinical": 1.0
+        },
+        {
+          "k": 384,
+          "spearman_vs_4096": 0.9273,
+          "pearson_vs_4096": 0.8293,
+          "roc_auc": 0.92,
+          "positives_strictly_below_negatives": false,
+          "mean_positive_score": -0.1524,
+          "mean_negative_score": 0.1749,
+          "positive_rankings": {
+            "nintedanib": {
+              "reversal_score": -0.0866,
+              "rank": 3.0,
+              "out_of": 10,
+              "rank_percentile": 30.0,
+              "n_up": 96,
+              "n_down": 96
+            },
+            "pirfenidone": {
+              "reversal_score": -0.0703,
+              "rank": 4.0,
+              "out_of": 10,
+              "rank_percentile": 40.0,
+              "n_up": 22,
+              "n_down": 42
+            },
+            "nerandomilast": {
+              "reversal_score": -0.3338,
+              "rank": 1.0,
+              "out_of": 10,
+              "rank_percentile": 10.0,
+              "n_up": 96,
+              "n_down": 96
+            },
+            "treprostinil": {
+              "reversal_score": -0.2889,
+              "rank": 2.0,
+              "out_of": 10,
+              "rank_percentile": 20.0,
+              "n_up": 96,
+              "n_down": 96
+            },
+            "rentosertib": {
+              "reversal_score": 0.0176,
+              "rank": 7.0,
+              "out_of": 10,
+              "rank_percentile": 70.0,
+              "n_up": 96,
+              "n_down": 96
+            }
+          },
+          "estimated_seconds_per_compound": 36.323,
+          "roc_auc_4clinical": 1.0
+        },
+        {
+          "k": 512,
+          "spearman_vs_4096": 0.8424,
+          "pearson_vs_4096": 0.8937,
+          "roc_auc": 1.0,
+          "positives_strictly_below_negatives": true,
+          "mean_positive_score": -0.1652,
+          "mean_negative_score": 0.1156,
+          "positive_rankings": {
+            "nintedanib": {
+              "reversal_score": -0.1058,
+              "rank": 3.0,
+              "out_of": 10,
+              "rank_percentile": 30.0,
+              "n_up": 128,
+              "n_down": 128
+            },
+            "pirfenidone": {
+              "reversal_score": -0.0703,
+              "rank": 4.0,
+              "out_of": 10,
+              "rank_percentile": 40.0,
+              "n_up": 22,
+              "n_down": 42
+            },
+            "nerandomilast": {
+              "reversal_score": -0.3555,
+              "rank": 1.0,
+              "out_of": 10,
+              "rank_percentile": 10.0,
+              "n_up": 128,
+              "n_down": 128
+            },
+            "treprostinil": {
+              "reversal_score": -0.2779,
+              "rank": 2.0,
+              "out_of": 10,
+              "rank_percentile": 20.0,
+              "n_up": 128,
+              "n_down": 128
+            },
+            "rentosertib": {
+              "reversal_score": -0.0163,
+              "rank": 5.0,
+              "out_of": 10,
+              "rank_percentile": 50.0,
+              "n_up": 128,
+              "n_down": 128
+            }
+          },
+          "estimated_seconds_per_compound": 46.878,
+          "roc_auc_4clinical": 1.0
+        },
+        {
+          "k": 768,
+          "spearman_vs_4096": 0.9515,
+          "pearson_vs_4096": 0.9187,
+          "roc_auc": 0.88,
+          "positives_strictly_below_negatives": false,
+          "mean_positive_score": -0.1327,
+          "mean_negative_score": 0.1132,
+          "positive_rankings": {
+            "nintedanib": {
+              "reversal_score": -0.0913,
+              "rank": 3.0,
+              "out_of": 10,
+              "rank_percentile": 30.0,
+              "n_up": 192,
+              "n_down": 192
+            },
+            "pirfenidone": {
+              "reversal_score": -0.0703,
+              "rank": 4.0,
+              "out_of": 10,
+              "rank_percentile": 40.0,
+              "n_up": 22,
+              "n_down": 42
+            },
+            "nerandomilast": {
+              "reversal_score": -0.3232,
+              "rank": 1.0,
+              "out_of": 10,
+              "rank_percentile": 10.0,
+              "n_up": 192,
+              "n_down": 192
+            },
+            "treprostinil": {
+              "reversal_score": -0.2706,
+              "rank": 2.0,
+              "out_of": 10,
+              "rank_percentile": 20.0,
+              "n_up": 192,
+              "n_down": 192
+            },
+            "rentosertib": {
+              "reversal_score": 0.092,
+              "rank": 8.0,
+              "out_of": 10,
+              "rank_percentile": 80.0,
+              "n_up": 192,
+              "n_down": 192
+            }
+          },
+          "estimated_seconds_per_compound": 67.989,
+          "roc_auc_4clinical": 1.0
+        },
+        {
+          "k": 1024,
+          "spearman_vs_4096": 1.0,
+          "pearson_vs_4096": 0.9218,
+          "roc_auc": 0.84,
+          "positives_strictly_below_negatives": false,
+          "mean_positive_score": -0.1368,
+          "mean_negative_score": 0.1064,
+          "positive_rankings": {
+            "nintedanib": {
+              "reversal_score": -0.0688,
+              "rank": 4.0,
+              "out_of": 10,
+              "rank_percentile": 40.0,
+              "n_up": 256,
+              "n_down": 256
+            },
+            "pirfenidone": {
+              "reversal_score": -0.0703,
+              "rank": 3.0,
+              "out_of": 10,
+              "rank_percentile": 30.0,
+              "n_up": 22,
+              "n_down": 42
+            },
+            "nerandomilast": {
+              "reversal_score": -0.3575,
+              "rank": 1.0,
+              "out_of": 10,
+              "rank_percentile": 10.0,
+              "n_up": 256,
+              "n_down": 256
+            },
+            "treprostinil": {
+              "reversal_score": -0.2597,
+              "rank": 2.0,
+              "out_of": 10,
+              "rank_percentile": 20.0,
+              "n_up": 256,
+              "n_down": 256
+            },
+            "rentosertib": {
+              "reversal_score": 0.0725,
+              "rank": 9.0,
+              "out_of": 10,
+              "rank_percentile": 90.0,
+              "n_up": 256,
+              "n_down": 256
+            }
+          },
+          "estimated_seconds_per_compound": 89.099,
+          "roc_auc_4clinical": 1.0
+        },
+        {
+          "k": 2048,
+          "spearman_vs_4096": 0.9394,
+          "pearson_vs_4096": 0.939,
+          "roc_auc": 0.8,
+          "positives_strictly_below_negatives": false,
+          "mean_positive_score": -0.077,
+          "mean_negative_score": 0.1155,
+          "positive_rankings": {
+            "nintedanib": {
+              "reversal_score": 0.0093,
+              "rank": 5.0,
+              "out_of": 10,
+              "rank_percentile": 50.0,
+              "n_up": 512,
+              "n_down": 512
+            },
+            "pirfenidone": {
+              "reversal_score": -0.0703,
+              "rank": 3.0,
+              "out_of": 10,
+              "rank_percentile": 30.0,
+              "n_up": 22,
+              "n_down": 42
+            },
+            "nerandomilast": {
+              "reversal_score": -0.1319,
+              "rank": 2.0,
+              "out_of": 10,
+              "rank_percentile": 20.0,
+              "n_up": 512,
+              "n_down": 512
+            },
+            "treprostinil": {
+              "reversal_score": -0.273,
+              "rank": 1.0,
+              "out_of": 10,
+              "rank_percentile": 10.0,
+              "n_up": 512,
+              "n_down": 512
+            },
+            "rentosertib": {
+              "reversal_score": 0.0808,
+              "rank": 9.0,
+              "out_of": 10,
+              "rank_percentile": 90.0,
+              "n_up": 512,
+              "n_down": 512
+            }
+          },
+          "estimated_seconds_per_compound": 173.541,
+          "roc_auc_4clinical": 0.95
+        },
+        {
+          "k": 4096,
+          "spearman_vs_4096": 1.0,
+          "pearson_vs_4096": 1.0,
+          "roc_auc": 0.84,
+          "positives_strictly_below_negatives": false,
+          "mean_positive_score": -0.0348,
+          "mean_negative_score": 0.0999,
+          "positive_rankings": {
+            "nintedanib": {
+              "reversal_score": -0.0162,
+              "rank": 4.0,
+              "out_of": 10,
+              "rank_percentile": 40.0,
+              "n_up": 1024,
+              "n_down": 1024
+            },
+            "pirfenidone": {
+              "reversal_score": -0.0703,
+              "rank": 3.0,
+              "out_of": 10,
+              "rank_percentile": 30.0,
+              "n_up": 22,
+              "n_down": 42
+            },
+            "nerandomilast": {
+              "reversal_score": -0.12,
+              "rank": 1.0,
+              "out_of": 10,
+              "rank_percentile": 10.0,
+              "n_up": 1023,
+              "n_down": 1023
+            },
+            "treprostinil": {
+              "reversal_score": -0.0743,
+              "rank": 2.0,
+              "out_of": 10,
+              "rank_percentile": 20.0,
+              "n_up": 1024,
+              "n_down": 1024
+            },
+            "rentosertib": {
+              "reversal_score": 0.1067,
+              "rank": 9.0,
+              "out_of": 10,
+              "rank_percentile": 90.0,
+              "n_up": 1024,
+              "n_down": 1024
+            }
+          },
+          "estimated_seconds_per_compound": 342.425,
+          "roc_auc_4clinical": 1.0
+        }
+      ]
+    },
+    "regime_3_core_ipf_myofibroblast_ecm_42genes": {
+      "description": "42-gene canonical IPF myofibroblast ECM/contractile program (signed net reversal)",
+      "paso_a_15mols_auc5": 0.79,
+      "paso_a_15mols_auc4_clinical": 0.9,
+      "ablation_table": [
+        {
+          "k": 128,
+          "spearman_vs_4096": 0.88,
+          "pearson_vs_4096": 0.7861,
+          "roc_auc_5pos": 1.0,
+          "roc_auc_4clinical": 1.0,
+          "positive_rankings": {
+            "nintedanib": {
+              "net_ecm_score": -0.1429,
+              "rank": 2.0
+            },
+            "pirfenidone": {
+              "net_ecm_score": -0.119,
+              "rank": 4.0
+            },
+            "nerandomilast": {
+              "net_ecm_score": -0.1429,
+              "rank": 2.0
+            },
+            "treprostinil": {
+              "net_ecm_score": -0.1429,
+              "rank": 2.0
+            },
+            "rentosertib": {
+              "net_ecm_score": -0.0476,
+              "rank": 5.0
+            }
+          }
+        },
+        {
+          "k": 256,
+          "spearman_vs_4096": 0.9483,
+          "pearson_vs_4096": 0.9079,
+          "roc_auc_5pos": 0.96,
+          "roc_auc_4clinical": 1.0,
+          "positive_rankings": {
+            "nintedanib": {
+              "net_ecm_score": -0.2143,
+              "rank": 3.0
+            },
+            "pirfenidone": {
+              "net_ecm_score": -0.119,
+              "rank": 4.0
+            },
+            "nerandomilast": {
+              "net_ecm_score": -0.2857,
+              "rank": 1.0
+            },
+            "treprostinil": {
+              "net_ecm_score": -0.2619,
+              "rank": 2.0
+            },
+            "rentosertib": {
+              "net_ecm_score": 0.0238,
+              "rank": 6.0
+            }
+          }
+        },
+        {
+          "k": 384,
+          "spearman_vs_4096": 0.9451,
+          "pearson_vs_4096": 0.9687,
+          "roc_auc_5pos": 0.94,
+          "roc_auc_4clinical": 1.0,
+          "positive_rankings": {
+            "nintedanib": {
+              "net_ecm_score": -0.2143,
+              "rank": 3.0
+            },
+            "pirfenidone": {
+              "net_ecm_score": -0.119,
+              "rank": 4.0
+            },
+            "nerandomilast": {
+              "net_ecm_score": -0.4762,
+              "rank": 1.0
+            },
+            "treprostinil": {
+              "net_ecm_score": -0.2619,
+              "rank": 2.0
+            },
+            "rentosertib": {
+              "net_ecm_score": 0.0714,
+              "rank": 6.5
+            }
+          }
+        },
+        {
+          "k": 512,
+          "spearman_vs_4096": 0.9362,
+          "pearson_vs_4096": 0.9649,
+          "roc_auc_5pos": 0.92,
+          "roc_auc_4clinical": 1.0,
+          "positive_rankings": {
+            "nintedanib": {
+              "net_ecm_score": -0.2143,
+              "rank": 3.0
+            },
+            "pirfenidone": {
+              "net_ecm_score": -0.119,
+              "rank": 4.0
+            },
+            "nerandomilast": {
+              "net_ecm_score": -0.4762,
+              "rank": 1.0
+            },
+            "treprostinil": {
+              "net_ecm_score": -0.2619,
+              "rank": 2.0
+            },
+            "rentosertib": {
+              "net_ecm_score": 0.119,
+              "rank": 7.0
+            }
+          }
+        },
+        {
+          "k": 768,
+          "spearman_vs_4096": 0.9605,
+          "pearson_vs_4096": 0.9771,
+          "roc_auc_5pos": 0.96,
+          "roc_auc_4clinical": 1.0,
+          "positive_rankings": {
+            "nintedanib": {
+              "net_ecm_score": -0.2619,
+              "rank": 2.0
+            },
+            "pirfenidone": {
+              "net_ecm_score": -0.119,
+              "rank": 4.0
+            },
+            "nerandomilast": {
+              "net_ecm_score": -0.5238,
+              "rank": 1.0
+            },
+            "treprostinil": {
+              "net_ecm_score": -0.2381,
+              "rank": 3.0
+            },
+            "rentosertib": {
+              "net_ecm_score": 0.119,
+              "rank": 6.0
+            }
+          }
+        },
+        {
+          "k": 1024,
+          "spearman_vs_4096": 0.9725,
+          "pearson_vs_4096": 0.9854,
+          "roc_auc_5pos": 0.96,
+          "roc_auc_4clinical": 1.0,
+          "positive_rankings": {
+            "nintedanib": {
+              "net_ecm_score": -0.2381,
+              "rank": 2.5
+            },
+            "pirfenidone": {
+              "net_ecm_score": -0.119,
+              "rank": 4.0
+            },
+            "nerandomilast": {
+              "net_ecm_score": -0.5714,
+              "rank": 1.0
+            },
+            "treprostinil": {
+              "net_ecm_score": -0.2381,
+              "rank": 2.5
+            },
+            "rentosertib": {
+              "net_ecm_score": 0.1429,
+              "rank": 6.0
+            }
+          }
+        },
+        {
+          "k": 2048,
+          "spearman_vs_4096": 0.9634,
+          "pearson_vs_4096": 0.9895,
+          "roc_auc_5pos": 0.96,
+          "roc_auc_4clinical": 1.0,
+          "positive_rankings": {
+            "nintedanib": {
+              "net_ecm_score": -0.2381,
+              "rank": 2.5
+            },
+            "pirfenidone": {
+              "net_ecm_score": -0.119,
+              "rank": 4.0
+            },
+            "nerandomilast": {
+              "net_ecm_score": -0.619,
+              "rank": 1.0
+            },
+            "treprostinil": {
+              "net_ecm_score": -0.2381,
+              "rank": 2.5
+            },
+            "rentosertib": {
+              "net_ecm_score": 0.1429,
+              "rank": 6.0
+            }
+          }
+        },
+        {
+          "k": 4096,
+          "spearman_vs_4096": 1.0,
+          "pearson_vs_4096": 1.0,
+          "roc_auc_5pos": 0.92,
+          "roc_auc_4clinical": 1.0,
+          "positive_rankings": {
+            "nintedanib": {
+              "net_ecm_score": -0.2857,
+              "rank": 2.0
+            },
+            "pirfenidone": {
+              "net_ecm_score": -0.119,
+              "rank": 4.0
+            },
+            "nerandomilast": {
+              "net_ecm_score": -0.8095,
+              "rank": 1.0
+            },
+            "treprostinil": {
+              "net_ecm_score": -0.2381,
+              "rank": 3.0
+            },
+            "rentosertib": {
+              "net_ecm_score": 0.1905,
+              "rank": 7.0
+            }
+          }
+        }
+      ]
+    },
+    "token_position_signal_decay": {
+      "nintedanib": {
+        "0-384": {
+          "up_ecm": 0,
+          "down_ecm": 9
+        },
+        "384-768": {
+          "up_ecm": 0,
+          "down_ecm": 2
+        },
+        "768-2048": {
+          "up_ecm": 1,
+          "down_ecm": 0
+        },
+        "2048-4096": {
+          "up_ecm": 0,
+          "down_ecm": 2
+        }
+      },
+      "pirfenidone": {
+        "0-384": {
+          "up_ecm": 0,
+          "down_ecm": 5
+        },
+        "384-768": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        },
+        "768-2048": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        },
+        "2048-4096": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        }
+      },
+      "nerandomilast": {
+        "0-384": {
+          "up_ecm": 0,
+          "down_ecm": 20
+        },
+        "384-768": {
+          "up_ecm": 0,
+          "down_ecm": 2
+        },
+        "768-2048": {
+          "up_ecm": 0,
+          "down_ecm": 4
+        },
+        "2048-4096": {
+          "up_ecm": 0,
+          "down_ecm": 8
+        }
+      },
+      "treprostinil": {
+        "0-384": {
+          "up_ecm": 1,
+          "down_ecm": 12
+        },
+        "384-768": {
+          "up_ecm": 1,
+          "down_ecm": 0
+        },
+        "768-2048": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        },
+        "2048-4096": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        }
+      },
+      "rentosertib": {
+        "0-384": {
+          "up_ecm": 7,
+          "down_ecm": 4
+        },
+        "384-768": {
+          "up_ecm": 2,
+          "down_ecm": 0
+        },
+        "768-2048": {
+          "up_ecm": 3,
+          "down_ecm": 2
+        },
+        "2048-4096": {
+          "up_ecm": 3,
+          "down_ecm": 1
+        }
+      },
+      "acetaminophen": {
+        "0-384": {
+          "up_ecm": 13,
+          "down_ecm": 6
+        },
+        "384-768": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        },
+        "768-2048": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        },
+        "2048-4096": {
+          "up_ecm": 1,
+          "down_ecm": 1
+        }
+      },
+      "caffeine": {
+        "0-384": {
+          "up_ecm": 8,
+          "down_ecm": 5
+        },
+        "384-768": {
+          "up_ecm": 3,
+          "down_ecm": 0
+        },
+        "768-2048": {
+          "up_ecm": 8,
+          "down_ecm": 1
+        },
+        "2048-4096": {
+          "up_ecm": 0,
+          "down_ecm": 1
+        }
+      },
+      "metformin": {
+        "0-384": {
+          "up_ecm": 16,
+          "down_ecm": 3
+        },
+        "384-768": {
+          "up_ecm": 4,
+          "down_ecm": 0
+        },
+        "768-2048": {
+          "up_ecm": 0,
+          "down_ecm": 1
+        },
+        "2048-4096": {
+          "up_ecm": 1,
+          "down_ecm": 0
+        }
+      },
+      "loratadine": {
+        "0-384": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        },
+        "384-768": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        },
+        "768-2048": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        },
+        "2048-4096": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        }
+      },
+      "ranitidine": {
+        "0-384": {
+          "up_ecm": 15,
+          "down_ecm": 5
+        },
+        "384-768": {
+          "up_ecm": 1,
+          "down_ecm": 0
+        },
+        "768-2048": {
+          "up_ecm": 0,
+          "down_ecm": 0
+        },
+        "2048-4096": {
+          "up_ecm": 6,
+          "down_ecm": 0
+        }
+      }
+    },
+    "vllm_l4_optimization_note": "CellGemma-E4B BF16 occupies 16.20 GB alloc / 16.77 GB reserved on L4 24 GB. vLLM failed at gmu=0.85 + max_model_len=8192 (0 free KV blocks); raising gmu=0.94 + max_model_len=2048 (matching k=384) + enforce_eager=True is required to unlock prefix-cached batching (~8-15x speedup over sequential transformers 9.44 tok/s)."
+  },
+  "vllm_microbenchmark": {
+    "generated_at_utc": "2026-12-06T20:26:00.093738+00:00",
+    "protocol": "ORDEN_OPERATIVA_02_VLLM_MICROBENCH",
+    "decision": "GO_L4_BF16_PURE (l4_auto_16: 2.401 s/compuesto <= 4.5s, 142.86 tok/s, 0.31 CCU, kv_cache_dtype=auto BF16 puro sin cuantizacion FP8; AUC5 Core ECM=0.870, AUC4 Dual=0.800; Spearman vs HF SDPA=0.8071 atribuible a tie-break BF16 FlashAttention vs SDPA)",
+    "selected_gpu": "L4",
+    "selected_mode": "l4_auto_16",
+    "selected_profile": {
+      "gmu": 0.94,
+      "max_model_len": 5120,
+      "max_num_seqs": 16,
+      "kv_cache_dtype": "auto",
+      "enforce_eager": true
+    },
+    "selected_seconds_per_compound": 2.401,
+    "selected_spearman_vs_paso_a": 0.8071,
+    "attempts": [
+      {
+        "status": "ok",
+        "mode": "l4_auto_16",
+        "profile": {
+          "gmu": 0.94,
+          "max_model_len": 5120,
+          "max_num_seqs": 16,
+          "kv_cache_dtype": "auto",
+          "enforce_eager": true
+        },
+        "gpu": "NVIDIA L4",
+        "vram_total_gb": 23.66,
+        "load_seconds": 231.09,
+        "warmup_seconds": 26.55,
+        "generate_seconds": 36.02,
+        "seconds_per_compound": 2.401,
+        "total_output_tokens": 5146,
+        "tokens_per_second": 142.86,
+        "prompt_len_min": 4299,
+        "prompt_len_max": 4346,
+        "vram_peak_alloc_gb": 16.79,
+        "vram_peak_reserved_gb": 17.25,
+        "token_counts": {
+          "nintedanib": 384,
+          "pirfenidone": 129,
+          "nerandomilast": 384,
+          "treprostinil": 384,
+          "rentosertib": 384,
+          "acetaminophen": 384,
+          "caffeine": 384,
+          "metformin": 384,
+          "loratadine": 25,
+          "ranitidine": 384,
+          "ibuprofen": 384,
+          "aspirin": 384,
+          "diphenhydramine": 384,
+          "warfarin": 384,
+          "propranolol": 384
+        },
+        "gpu_requested": "L4",
+        "wall_seconds": 530.0,
+        "ccu_spent": 0.31,
+        "balance_before": 73.7,
+        "balance_after": 73.39,
+        "measured_ccu_rate_per_hour": 0.0,
+        "concordance": {
+          "n_molecules": 15,
+          "exact_text_matches": 0,
+          "spearman_r2_vs_paso_a": 0.8071,
+          "pearson_r2_vs_paso_a": 0.7192,
+          "spearman_core_ecm_vs_paso_a": 0.7873,
+          "vllm_roc_auc_5pos_r2": 0.62,
+          "vllm_roc_auc_4clinical_r2": 0.675,
+          "per_molecule": {
+            "nintedanib": {
+              "vllm_r2": -0.3283,
+              "ref_r2": -0.079,
+              "vllm_ecm": -0.2381,
+              "ref_ecm": -0.2143,
+              "exact_text": false
+            },
+            "pirfenidone": {
+              "vllm_r2": 0.2344,
+              "ref_r2": -0.0703,
+              "vllm_ecm": -0.2381,
+              "ref_ecm": -0.119,
+              "exact_text": false
+            },
+            "nerandomilast": {
+              "vllm_r2": -0.4014,
+              "ref_r2": -0.3714,
+              "vllm_ecm": -0.3095,
+              "ref_ecm": -0.4762,
+              "exact_text": false
+            },
+            "treprostinil": {
+              "vllm_r2": -0.0523,
+              "ref_r2": -0.2889,
+              "vllm_ecm": -0.1667,
+              "ref_ecm": -0.2619,
+              "exact_text": false
+            },
+            "rentosertib": {
+              "vllm_r2": 0.0156,
+              "ref_r2": 0.0667,
+              "vllm_ecm": -0.0714,
+              "ref_ecm": 0.0714,
+              "exact_text": false
+            },
+            "acetaminophen": {
+              "vllm_r2": 0.024,
+              "ref_r2": 0.375,
+              "vllm_ecm": 0.1905,
+              "ref_ecm": 0.1667,
+              "exact_text": false
+            },
+            "caffeine": {
+              "vllm_r2": 0.0762,
+              "ref_r2": 0.0514,
+              "vllm_ecm": 0.1905,
+              "ref_ecm": 0.0714,
+              "exact_text": false
+            },
+            "metformin": {
+              "vllm_r2": 0.4985,
+              "ref_r2": 0.4948,
+              "vllm_ecm": 0.5,
+              "ref_ecm": 0.3095,
+              "exact_text": false
+            },
+            "loratadine": {
+              "vllm_r2": 0.0,
+              "ref_r2": 0.0,
+              "vllm_ecm": 0.0,
+              "ref_ecm": 0.0,
+              "exact_text": false
+            },
+            "ranitidine": {
+              "vllm_r2": 0.2199,
+              "ref_r2": 0.0512,
+              "vllm_ecm": 0.3571,
+              "ref_ecm": 0.2381,
+              "exact_text": false
+            },
+            "ibuprofen": {
+              "vllm_r2": -0.4338,
+              "ref_r2": -0.4271,
+              "vllm_ecm": -0.1905,
+              "ref_ecm": -0.1667,
+              "exact_text": false
+            },
+            "aspirin": {
+              "vllm_r2": 0.0048,
+              "ref_r2": 0.2794,
+              "vllm_ecm": -0.0238,
+              "ref_ecm": -0.0238,
+              "exact_text": false
+            },
+            "diphenhydramine": {
+              "vllm_r2": -0.037,
+              "ref_r2": -0.2206,
+              "vllm_ecm": -0.0476,
+              "ref_ecm": -0.0952,
+              "exact_text": false
+            },
+            "warfarin": {
+              "vllm_r2": -0.0043,
+              "ref_r2": -0.1797,
+              "vllm_ecm": -0.0476,
+              "ref_ecm": -0.3571,
+              "exact_text": false
+            },
+            "propranolol": {
+              "vllm_r2": -0.0624,
+              "ref_r2": -0.1008,
+              "vllm_ecm": -0.3095,
+              "ref_ecm": -0.0952,
+              "exact_text": false
+            }
+          }
+        }
+      },
+      {
+        "status": "error",
+        "gpu_requested": "A100",
+        "modes_tried": [
+          "a100_auto_32",
+          "a100_auto_16"
+        ],
+        "rc": 1,
+        "wall_seconds": 194.7,
+        "ccu_spent": 0.0,
+        "balance_after": 73.39,
+        "log_tail": "[colab] Creating session 'run-f4638c'...\n[colab] Backend returned HTTP 503 while allocating A100. If this is a newly entitled or first-time Colab account, open https://colab.research.google.com/ once in a browser to accept the Colab Terms of Service. Otherwise, capacity for this runtime may be temporarily unavailable; wait and retry, try another accelerator, or check `colab sessions`.\n"
+      }
+    ],
+    "selected_auc5_core_ecm": 0.87,
+    "selected_auc4_dual": 0.8
+  }
+}

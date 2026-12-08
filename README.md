@@ -1,0 +1,30 @@
+# `cellgemma-ipf-benchmark` — IPF Single-Cell Perturbation & Alveolar Safety Benchmark
+
+**Author:** Tomás Mallaina Montalbán — Independent Researcher  
+**Prospective Preregistration (2027–2029 Clinical Readouts, Zenodo):** https://doi.org/10.5281/zenodo.24960478  
+**Methods Preprint:** *To be linked here upon bioRxiv deposit.*  
+**License:** Apache License 2.0 ([LICENSE](LICENSE))
+
+---
+
+## Overview
+
+Open-Core **Layer 1** methodology and safety benchmark for zero-shot single-cell perturbation modeling with `google/cellgemma-e4b` (pure BF16, `temperature = 0.0`) in **Idiopathic Pulmonary Fibrosis (IPF)**.
+
+This repository contains exclusively public human single-cell lung atlas workflows, alveolar epithelial safety benchmarking, and deterministic clinical-control inference benchmarks:
+
+1. **Four-State Subpopulation Purification & Zero-Disk External Replication:** Donor-pseudobulk purification of 4 orthogonal human lung states from Habermann *et al.* (`GSE135893`) with memory-bounded streaming external validation in Adams *et al.* (`GSE136831`, 312,928 cells, 0 bytes permanent raw disk): `CTHRC1+` myofibroblasts (ρ = 0.791, 89.0% directional concordance), `KRT17+/KRT5-` aberrant basaloid cells (ρ = 0.935, 98.3%), `Healthy AT2` pneumocytes (ρ = 0.687, 74.1%), and `SPP1+` macrophages (ρ = 0.462, 68.3%).
+2. **Pulmonary `ITGB6` Audit & 4th-State `Healthy AT2` Safety Gate:** Single-cell quantification showing that the total `AT2` compartment harbors **63.7%** of all pulmonary `ITGB6+` cells (`3,356 / 5,269`) and **53.3%** of `ITGB6` UMI (`7,751 / 14,545`) in Habermann (`5.36` vs. `6.40` in Adams), motivating a mandatory 11-gene alveolar surfactant/identity safety gate (`VETO_AT2_DISRUPTION` at `>= 3/11`).
+3. **Deterministic Calibration, Prefix Truncation Ablation (`k = 128 → 4096`), and `15.1×` vLLM L4 Serving:** Calibration across the expanded `n = 15` public clinical panel (`nintedanib`, `pirfenidone`, `nerandomilast`, `treprostinil`, `rentosertib` vs. 10 public negative controls; ROC-AUC = `0.900` Core ECM, `0.775` data-driven), proving 59–100% of antifibrotic ECM signal concentrates within tokens `0–384` (ρ = `0.927` vs. `k = 4096`) and `142.9 tok/s` (`2.40 s/compound`) under prefix-cached pure-BF16 vLLM on a single 24 GB NVIDIA L4 GPU.
+
+---
+
+## Repository Contents
+
+- `benchmarks/`: Public benchmark JSONs (`adams_crossval.json`, `benchmarks_cellgemma.json`, `vllm_microbench_result.json`).
+- `figures/`: Publication-grade 300-DPI figures (`fig1_lineage_purification_adams`, `fig2_truncation_ablation_controls`, `fig3a_vllm_speedup_safe`, `fig4_itgb6_at2_safe` in `.png`, `.svg`, and `.pdf`) plus figure generation script (`make_figs_safe.py`).
+- `scripts/`: Layer-1 public pipeline scripts (`prep_cell_sentences.py`, `paso_1b_adams_y_ortogonal.py`, `analyze_truncation_ablation.py`).
+
+## Governance & Data Scope
+
+All data, reference controls, and scripts in this repository derive strictly from public single-cell lung atlases (`GSE135893`, `GSE136831`) and public clinical control drugs. Downstream proprietary screening and translational prioritization pipelines are maintained separately under confidential IP governance.

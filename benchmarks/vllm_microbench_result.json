@@ -1,0 +1,196 @@
+{
+  "generated_at_utc": "2026-12-06T20:26:00.093738+00:00",
+  "protocol": "ORDEN_OPERATIVA_02_VLLM_MICROBENCH",
+  "decision": "GO_L4_BF16_PURE (l4_auto_16: 2.401 s/compuesto <= 4.5s, 142.86 tok/s, 0.31 CCU, kv_cache_dtype=auto BF16 puro sin cuantizacion FP8; AUC5 Core ECM=0.870, AUC4 Dual=0.800; Spearman vs HF SDPA=0.8071 atribuible a tie-break BF16 FlashAttention vs SDPA)",
+  "selected_gpu": "L4",
+  "selected_mode": "l4_auto_16",
+  "selected_profile": {
+    "gmu": 0.94,
+    "max_model_len": 5120,
+    "max_num_seqs": 16,
+    "kv_cache_dtype": "auto",
+    "enforce_eager": true
+  },
+  "selected_seconds_per_compound": 2.401,
+  "selected_spearman_vs_paso_a": 0.8071,
+  "attempts": [
+    {
+      "status": "ok",
+      "mode": "l4_auto_16",
+      "profile": {
+        "gmu": 0.94,
+        "max_model_len": 5120,
+        "max_num_seqs": 16,
+        "kv_cache_dtype": "auto",
+        "enforce_eager": true
+      },
+      "gpu": "NVIDIA L4",
+      "vram_total_gb": 23.66,
+      "load_seconds": 231.09,
+      "warmup_seconds": 26.55,
+      "generate_seconds": 36.02,
+      "seconds_per_compound": 2.401,
+      "total_output_tokens": 5146,
+      "tokens_per_second": 142.86,
+      "prompt_len_min": 4299,
+      "prompt_len_max": 4346,
+      "vram_peak_alloc_gb": 16.79,
+      "vram_peak_reserved_gb": 17.25,
+      "token_counts": {
+        "nintedanib": 384,
+        "pirfenidone": 129,
+        "nerandomilast": 384,
+        "treprostinil": 384,
+        "rentosertib": 384,
+        "acetaminophen": 384,
+        "caffeine": 384,
+        "metformin": 384,
+        "loratadine": 25,
+        "ranitidine": 384,
+        "ibuprofen": 384,
+        "aspirin": 384,
+        "diphenhydramine": 384,
+        "warfarin": 384,
+        "propranolol": 384
+      },
+      "gpu_requested": "L4",
+      "wall_seconds": 530.0,
+      "ccu_spent": 0.31,
+      "balance_before": 73.7,
+      "balance_after": 73.39,
+      "measured_ccu_rate_per_hour": 0.0,
+      "concordance": {
+        "n_molecules": 15,
+        "exact_text_matches": 0,
+        "spearman_r2_vs_paso_a": 0.8071,
+        "pearson_r2_vs_paso_a": 0.7192,
+        "spearman_core_ecm_vs_paso_a": 0.7873,
+        "vllm_roc_auc_5pos_r2": 0.62,
+        "vllm_roc_auc_4clinical_r2": 0.675,
+        "per_molecule": {
+          "nintedanib": {
+            "vllm_r2": -0.3283,
+            "ref_r2": -0.079,
+            "vllm_ecm": -0.2381,
+            "ref_ecm": -0.2143,
+            "exact_text": false
+          },
+          "pirfenidone": {
+            "vllm_r2": 0.2344,
+            "ref_r2": -0.0703,
+            "vllm_ecm": -0.2381,
+            "ref_ecm": -0.119,
+            "exact_text": false
+          },
+          "nerandomilast": {
+            "vllm_r2": -0.4014,
+            "ref_r2": -0.3714,
+            "vllm_ecm": -0.3095,
+            "ref_ecm": -0.4762,
+            "exact_text": false
+          },
+          "treprostinil": {
+            "vllm_r2": -0.0523,
+            "ref_r2": -0.2889,
+            "vllm_ecm": -0.1667,
+            "ref_ecm": -0.2619,
+            "exact_text": false
+          },
+          "rentosertib": {
+            "vllm_r2": 0.0156,
+            "ref_r2": 0.0667,
+            "vllm_ecm": -0.0714,
+            "ref_ecm": 0.0714,
+            "exact_text": false
+          },
+          "acetaminophen": {
+            "vllm_r2": 0.024,
+            "ref_r2": 0.375,
+            "vllm_ecm": 0.1905,
+            "ref_ecm": 0.1667,
+            "exact_text": false
+          },
+          "caffeine": {
+            "vllm_r2": 0.0762,
+            "ref_r2": 0.0514,
+            "vllm_ecm": 0.1905,
+            "ref_ecm": 0.0714,
+            "exact_text": false
+          },
+          "metformin": {
+            "vllm_r2": 0.4985,
+            "ref_r2": 0.4948,
+            "vllm_ecm": 0.5,
+            "ref_ecm": 0.3095,
+            "exact_text": false
+          },
+          "loratadine": {
+            "vllm_r2": 0.0,
+            "ref_r2": 0.0,
+            "vllm_ecm": 0.0,
+            "ref_ecm": 0.0,
+            "exact_text": false
+          },
+          "ranitidine": {
+            "vllm_r2": 0.2199,
+            "ref_r2": 0.0512,
+            "vllm_ecm": 0.3571,
+            "ref_ecm": 0.2381,
+            "exact_text": false
+          },
+          "ibuprofen": {
+            "vllm_r2": -0.4338,
+            "ref_r2": -0.4271,
+            "vllm_ecm": -0.1905,
+            "ref_ecm": -0.1667,
+            "exact_text": false
+          },
+          "aspirin": {
+            "vllm_r2": 0.0048,
+            "ref_r2": 0.2794,
+            "vllm_ecm": -0.0238,
+            "ref_ecm": -0.0238,
+            "exact_text": false
+          },
+          "diphenhydramine": {
+            "vllm_r2": -0.037,
+            "ref_r2": -0.2206,
+            "vllm_ecm": -0.0476,
+            "ref_ecm": -0.0952,
+            "exact_text": false
+          },
+          "warfarin": {
+            "vllm_r2": -0.0043,
+            "ref_r2": -0.1797,
+            "vllm_ecm": -0.0476,
+            "ref_ecm": -0.3571,
+            "exact_text": false
+          },
+          "propranolol": {
+            "vllm_r2": -0.0624,
+            "ref_r2": -0.1008,
+            "vllm_ecm": -0.3095,
+            "ref_ecm": -0.0952,
+            "exact_text": false
+          }
+        }
+      }
+    },
+    {
+      "status": "error",
+      "gpu_requested": "A100",
+      "modes_tried": [
+        "a100_auto_32",
+        "a100_auto_16"
+      ],
+      "rc": 1,
+      "wall_seconds": 194.7,
+      "ccu_spent": 0.0,
+      "balance_after": 73.39,
+      "log_tail": "[colab] Creating session 'run-f4638c'...\n[colab] Backend returned HTTP 503 while allocating A100. If this is a newly entitled or first-time Colab account, open https://colab.research.google.com/ once in a browser to accept the Colab Terms of Service. Otherwise, capacity for this runtime may be temporarily unavailable; wait and retry, try another accelerator, or check `colab sessions`.\n"
+    }
+  ],
+  "raw_texts_selected": {},
+  "selected_auc5_core_ecm": 0.87,
+  "selected_auc4_dual": 0.8
+}
